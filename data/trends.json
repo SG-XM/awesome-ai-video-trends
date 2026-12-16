@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "mambo-lupita",
+    "name": "Mambo Lupita dance",
+    "reviewed_on": "2026-12-16",
+    "earliest_public_evidence_on": null,
+    "source_url": "https://aitrendclub.com/trends/mambo-lupita-dance",
+    "context_url": "https://dothetrend.ai/templates/mambo-lupita-ai-trend",
+    "context_published_on": null,
+    "source_type": "template_descriptions",
+    "breakout_on": null,
+    "origin_url": null,
+    "observation": "Both tools let a pet take the place of a dancing bear. AI Trend Club describes crossing steps and a turn. DoTheTrend also offers a version that keeps the setting of the input photo.",
+    "creative_angle": "Keep the turn and change the room. Start in a hallway and land the last step under stage lights."
+  },
+  {
+    "slug": "glass-fruit",
+    "name": "Glass fruit ASMR",
+    "reviewed_on": "2026-12-16",
+    "earliest_public_evidence_on": "2025-07-12",
+    "source_url": "https://www.youtube.com/watch?v=uhnfIfI1LKw",
+    "context_url": "https://blog.youtube/culture-and-trends/trending-now-august-2025/",
+    "context_published_on": "2025-08-15",
+    "source_type": "indexed_post_and_platform_article",
+    "breakout_on": null,
+    "origin_url": null,
+    "observation": "The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR.",
+    "creative_angle": "Make the first slice ring like glass. Let the second soften into jam with a quiet scrape."
+  },
+  {
+    "slug": "bigfoot-vlog",
+    "name": "Bigfoot wilderness vlog",
+    "reviewed_on": "2026-12-16",
+    "earliest_public_evidence_on": "2025-05-28",
+    "source_url": "https://www.youtube.com/watch?v=_LMjUZnr5lo",
+    "context_url": "https://www.youtube.com/watch?v=YWBse79gSy8",
+    "context_published_on": "2025-06-27",
+    "source_type": "indexed_post_and_tutorial",
+    "breakout_on": null,
+    "origin_url": null,
+    "observation": "Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3.",
+    "creative_angle": "Have Bigfoot teach viewers to spot tracks. Tilt down to reveal the trail leads straight back to the camera."
+  }
+]

@@ -1,0 +1,23 @@
+# Glass fruit ASMR
+
+The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR.
+
+[Evidence](https://www.youtube.com/watch?v=uhnfIfI1LKw) · [Context](https://blog.youtube/culture-and-trends/trending-now-august-2025/)
+
+## Evidence timeline
+
+- **2025-07-12** · [ForbiddenCuts ASMR](https://www.youtube.com/watch?v=uhnfIfI1LKw) published the example in our sample.
+- **2025-08-15** · [Further documentation](https://blog.youtube/culture-and-trends/trending-now-august-2025/) describes the format.
+- **2026-12-16** · We reviewed indexed YouTube metadata for this upload. The index showed **252,288 views** and **1,900 likes** and labeled its crawl “4 days ago”. Exact measurement time unknown. This is a cached reading for one video.
+
+Earliest dated evidence in this sample is 2025-07-12. Both dates above come from publication metadata. We have no established origin or breakout date.
+
+**Evidence limit** — The compilation covers many materials. Its counters include the whole upload. The YouTube article discusses the wider format and features a different video.
+
+## Try a variation
+
+Make the first slice ring like glass. Let the second soften into jam with a quiet scrape.
+
+Lock a macro shot on one pear. Put the sound change on the frame where the slice bends. Play it once muted to check whether the texture change still reads.
+
+[Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

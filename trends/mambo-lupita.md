@@ -1,0 +1,21 @@
+# Mambo Lupita dance
+
+Both tools let a pet take the place of a dancing bear. AI Trend Club describes crossing steps and a turn. DoTheTrend also offers a version that keeps the setting of the input photo.
+
+[Evidence](https://aitrendclub.com/trends/mambo-lupita-dance) · [Context](https://dothetrend.ai/templates/mambo-lupita-ai-trend)
+
+## Evidence timeline
+
+- **2026-12-16** · We compared [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) and [DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend). Both link to the same TikTok example. We could not verify that post directly.
+
+The pages support the choreography and casting options only. The publication date, earliest dated evidence and post counters remain unknown. We have no established origin or breakout date.
+
+**Evidence limit** — Two vendors pointing to one clip give us one lead. Neither provides an independent count of remakes.
+
+## Try a variation
+
+Keep the turn and change the room. Start in a hallway and land the last step under stage lights.
+
+Use the same pet and camera height in both clips. Cut when the dancer faces away. Check that the paws touch the floor at the same height on either side of the cut.
+
+[Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

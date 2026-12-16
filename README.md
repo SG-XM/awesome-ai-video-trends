@@ -1,8 +1,32 @@
-# Awesome AI Video Trends
+# EveryAITrend Radar · Awesome AI Video Trends
 
-A shot-planning guide to 13 photo-to-video templates. Start with the photos you have, then choose a frame and a running time. [Download the sortable CSV](./trends.csv) for photo counts, casting order and shot notes.
+**16 December 2026 · Mambo Lupita works in two settings.** [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) puts a pet in the bear’s stage routine. [DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend) also lets the pet dance in the room from its photo. Try cutting from hallway to spotlight halfway through the turn. [Shot plan and evidence](trends/mambo-lupita.md)
 
-**Disclosure** — EveryAITrend maintains this single-provider collection. Template links include GitHub campaign tags. We selected distinct filming and editing challenges, including unusual formats and supporting roles. Public pages do not establish traffic rankings.
+That date marks our review. The TikTok upload date and reach are still unverified.
+
+### Two earlier formats worth borrowing
+
+| Dated example | What the creator did | A variation to try |
+|---|---|---|
+| [12 Jul 2025 · ForbiddenCuts ASMR](https://www.youtube.com/watch?v=uhnfIfI1LKw) | Glass fruit goes from slices to jam in one compilation. | [Change the sound](trends/glass-fruit.md) from a ring to a scrape as the fruit bends. |
+| [28 May 2025 · Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) | Bigfoot starts a wilderness vlog. | [Delay the punchline](trends/bigfoot-vlog.md) until the guide recognizes his own tracks. |
+
+These are dated examples. We have too few measurements to rank formats or identify a breakout.
+
+[中文导读](README.zh-CN.md) · [Research method](METHODOLOGY.md) · [Contribute evidence](CONTRIBUTING.md) · [13 templates](#template-index)
+
+## Who this helps
+
+Creators can borrow a beat and change one element. Editors can jump to the source before assigning a story. Researchers can compare publication dates with the dates we checked the evidence.
+
+| Download | JSON | CSV |
+|---|---|---|
+| Format notes and sources | [Trends](data/trends.json) | [Trends](data/trends.csv) |
+| Post history, starting with one cached reading per tracked video | [Observations](data/observations.json) | [Observations](data/observations.csv) |
+
+## Photo-to-video shot planner
+
+EveryAITrend maintains this project. The 13 templates below come from EveryAITrend and include GitHub campaign tags. The research above also covers formats outside this collection. [Download the original template CSV](trends.csv).
 
 ## Choose a shot
 
@@ -83,4 +107,4 @@ These optional exercises work with tools that accept text. The linked templates 
 - [YouTube’s Shorts guide](https://support.google.com/youtube/answer/15424877?hl=en) explains format and duration criteria.
 - [YouTube’s synthetic content guidance](https://support.google.com/youtube/answer/14328491?hl=en) covers disclosure during upload.
 
-Public pages checked December 16, 2026. We verified page access and listed specifications only. We did not generate or download videos. Availability, credit costs and outputs can change. In the CSV, different minimum and maximum times indicate discrete versions. Import aspect_ratio as text to prevent spreadsheet time conversion.
+Template pages checked December 16, 2026. We verified page access and listed specifications only. We did not generate or download videos. Availability, credit costs and outputs can change. In the CSV, different minimum and maximum times indicate discrete versions. Import aspect_ratio as text to prevent spreadsheet time conversion.

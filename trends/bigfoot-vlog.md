@@ -1,0 +1,23 @@
+# Bigfoot wilderness vlog
+
+Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3.
+
+[Evidence](https://www.youtube.com/watch?v=_LMjUZnr5lo) · [Context](https://www.youtube.com/watch?v=YWBse79gSy8)
+
+## Evidence timeline
+
+- **2025-05-28** · [Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) published the example in our sample.
+- **2025-06-27** · [Further documentation](https://www.youtube.com/watch?v=YWBse79gSy8) describes the format.
+- **2026-12-16** · We reviewed indexed YouTube metadata for this upload. The index showed **166,032 views** and **3,200 likes** and labeled its crawl “4 days ago”. Exact measurement time unknown. This is a cached reading for one video.
+
+Earliest dated evidence in this sample is 2025-05-28. Both dates above come from publication metadata. We have no established origin or breakout date.
+
+**Evidence limit** — The tutorial documents an AI workflow for this format. The model used for the earlier upload is unconfirmed.
+
+## Try a variation
+
+Have Bigfoot teach viewers to spot tracks. Tilt down to reveal the trail leads straight back to the camera.
+
+Record one confident line before the tilt. Leave two beats of forest sound for the audience to recognize the footprints before the guide does.
+
+[Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)
