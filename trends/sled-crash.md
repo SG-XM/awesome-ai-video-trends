@@ -1,0 +1,15 @@
+# Sled Crash
+
+A rider shoots off a snowy ledge on a sled and lands in a pine.
+
+## Try a variation
+
+Leave the tree still for one beat before a shower of snow.
+
+## Public template evidence
+
+[EveryAITrend](https://everyaitrend.com/trends/sled-crash-ai) · [MakeViral](https://www.makeviral.ai/templates/sled-crash-ai-trend)
+
+Reviewed 2026-12-16. This describes the advertised routine. The review establishes no release date, origin, breakout or audience count.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

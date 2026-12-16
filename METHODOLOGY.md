@@ -16,7 +16,11 @@ We sample public examples that teach a repeatable creative choice. A pitch must 
 | YouTube watch pages, TikTok video pages and Instagram Reels | A specific upload, its displayed date and visible counters | Use a permanent post URL. Attribute creator descriptions. |
 | Public search index entries for those same URLs | Dated metadata or cached counters tied to an exact ID | Identify the method and preserve any crawl-age label. A snippet with ambiguous attribution is unusable. |
 | YouTube Culture & Trends, TikTok Newsroom | Dated platform commentary and examples | An article date belongs to the article. |
-| AI Trend Club, DoTheTrend, EveryAITrend | Published template mechanics, input requirements and links for follow-up | Exclude vendor estimates, claimed origins and popularity figures. |
+| AI Trend Club, DoTheTrend, EveryAITrend, MakeViral | Published template mechanics, input requirements and links for follow-up | Exclude vendor estimates, claimed origins and popularity figures. |
+
+MakeViral describes the sequence of gestures and scene changes in public text, including routines outside our own catalog. We use it only for those mechanics. EveryAITrend maintains Radar and is a first-party source for its own templates. Two listings can describe the same reference clip. Neither listing establishes independent adoption.
+
+Group copies by the action and payoff, even when a title, cast or setting changes. For example, La Mansión VIP and Queremos Contenido name the same kitchen routine. The New Year handshake, burning digits and sunrise walk have distinct actions. A template review date records access only. Leave publication, earliest evidence, origin and breakout fields empty without separate qualifying evidence.
 
 Propose additions to this list with a justification before using them. Exclude private groups, leaked material, account-only dashboards, generated summaries and reuploads presented as originals.
 
@@ -30,7 +34,7 @@ Propose additions to this list with a justification before using them. Exclude p
 
 ## Data contract
 
-[Formats](data/trends.json) and [post observations](data/observations.json) are UTF-8 arrays with matching CSV columns. Join by stable **slug**, also the filename under [trends](trends/). Each format has one evidence URL and one context URL. The context date refers to that second source. The source type identifies how the pair was reviewed. A format can have zero tracked posts.
+[Formats](data/trends.json) and [post observations](data/observations.json) are UTF-8 arrays with matching CSV columns. Join by stable **slug**, also the filename under [trends](trends/). Each format has one evidence URL and an optional context URL. Use `template_description` for one public template and `template_descriptions` for a pair. Leave both context fields empty when there is no second source. The context date refers to that second source. The source type identifies how the pair was reviewed. A format can have zero tracked posts.
 
 The observation key is (platform, post_id, reviewed_on, method), with at most one reading per method per post per UTC day. Keep IDs as text. Dates use YYYY-MM-DD. **reviewed_on** records when we read the source. **measured_at** is an ISO 8601 UTC timestamp for a known measurement instant. For direct checks use method **direct** and record the capture time. For **indexed_metadata**, retain the index age label verbatim and leave unknown measurement times empty.
 

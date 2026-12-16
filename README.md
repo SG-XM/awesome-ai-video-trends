@@ -1,5 +1,7 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
+[Browse all 57 format notes](#format-index)
+
 **16 December 2026 · Mambo Lupita works in two settings.** [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) puts a pet in the bear’s stage routine. [DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend) also lets the pet dance in the room from its photo. Try cutting from hallway to spotlight halfway through the turn. [Shot plan and evidence](trends/mambo-lupita.md)
 
 That date marks our review. The TikTok upload date and reach are still unverified.
@@ -108,3 +110,67 @@ These optional exercises work with tools that accept text. The linked templates 
 - [YouTube’s synthetic content guidance](https://support.google.com/youtube/answer/14328491?hl=en) covers disclosure during upload.
 
 Template pages checked December 16, 2026. We verified page access and listed specifications only. We did not generate or download videos. Availability, credit costs and outputs can change. In the CSV, different minimum and maximum times indicate discrete versions. Import aspect_ratio as text to prevent spreadsheet time conversion.
+
+## Format index
+
+Browse 57 formats by name. Each note links to its evidence and suggests one change to try. The original three notes are joined by 35 EveryAITrend formats and 19 additional formats from MakeViral. The template review on 16 December 2026 documents mechanics only. Casting and setting variants share a note. [JSON](data/trends.json) · [CSV](data/trends.csv)
+
+| Format | What happens |
+|---|---|
+| [2026 vs 2027](trends/2026-vs-2027.md) | Two versions of one person meet across a split frame, shake hands and part with a suitcase. |
+| [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
+| [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
+| [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
+| [Bicep Heart](trends/bicep-heart.md) | A sleeve goes up and a curved hand completes a heart against a flexed arm. |
+| [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3. |
+| [Blurred Lines dance](trends/blurred-lines-dance.md) | Two or three friends raise their arms in sync before taking turns at the front of the group. |
+| [Cat Transition](trends/cat-transition.md) | A cat rises from a white floor and reaches into a fisheye lens as black cartoon cats appear on the beat. |
+| [Charlie Brown dance](trends/charlie-brown-dance.md) | Four friends each repeat a different Peanuts party move to the same piano tune. |
+| [Christmas Transition](trends/christmas-transition.md) | A palm covers the camera at home and uncovers a glittering gown beside a Christmas tree. |
+| [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | A bathtub selfie reveals a console going into the water. Another version plays the cleaning joke at a kitchen sink. |
+| [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
+| [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
+| [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
+| [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
+| [Glass fruit ASMR](trends/glass-fruit.md) | The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR. |
+| [Glove Knock](trends/glove-knock.md) | Red and blue cartoon gloves take turns popping up from below a face until the cheeks puff up. |
+| [Goodbye 2026 Welcome 2027](trends/goodbye-2026-welcome-2027.md) | A walker crosses from icy blue 2026 digits to a gold 2027 above the clouds and opens both arms at sunrise. |
+| [Great Teacher Onizuka opening edit](trends/great-teacher-onizuka.md) | The edit recasts an anime opening with a new lead across scenes including a pool float and a checkered corridor. |
+| [GTA 6 Car Wash](trends/gta-6-car-wash.md) | A car rinse and wheel scrub earn a game-style mission completion screen. |
+| [Headbop](trends/head-bop.md) | Four floating heads of different sizes bounce against black and flip their arrangement halfway through. |
+| [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | A pedestrian stands between two burglars at a snowy crossing. Both fall and the pedestrian strolls away. |
+| [Hotel Lobby](trends/hotel-lobby.md) | Two performers share a wide frame and mirror the timing of each other’s hand and arm gestures. |
+| [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | A pet pleads for a burger at the counter and reappears on the other side wearing a cashier’s cap. |
+| [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | The Who’s Your Bias chorus moves from a chin gesture to high kicks and hands framing the face. |
+| [INMU KING dance](trends/inmu-king-dance.md) | The dancer bounces with hands behind the head and brings both thumbs toward the chest. |
+| [JD Habibi dance](trends/jd-habibi-dance.md) | A solo dancer smiles on a flower path. In the street duet, two dancers lift their knees together. |
+| [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | A pet sits beside a Christmas tree and sings Jingle Bell Rock with eyes squeezed shut. |
+| [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | A nighttime pizza handoff turns into a tipping sketch, with a second hundred-dollar bill as the reveal. |
+| [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | The kitchen dance also called El Trend del Rod pairs a chin touch and chest pat with rolling forearms and a final overhead pose. |
+| [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | A dancer in a floral dress and boots twists a raised knee and drops into a squat on porch steps in one take. |
+| [Mambo Lupita dance](trends/mambo-lupita.md) | Both tools let a pet take the place of a dancing bear. AI Trend Club describes crossing steps and a turn. DoTheTrend also offers a version that keeps the setting of the input photo. |
+| [Milkshake dance](trends/milkshake-dance.md) | Arm pumps and hip sways lead into a sharp hair flip and a point toward the viewer. |
+| [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | A line of dancers moves from quick claps to a raised arm, a hair flip and a low squat. |
+| [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | The subject walks across a floor covered in bills and poses with a phone at a large mirror. |
+| [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
+| [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
+| [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |
+| [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
+| [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
+| [Red Carpet Dance](trends/red-carpet-dance.md) | One friend unfurls a carpet in Times Square for the other to dance on. |
+| [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | A bedtime robot interrupts scrolling with a comic bop, confiscates the phone and puts the sleeper behind a mask. |
+| [Santa Gift](trends/santa-gift.md) | A car becomes a rooftop present. A crane lowers it onto a chimney, with a helicopter option for the delivery. |
+| [Santa Hat Pet](trends/santa-hat-pet.md) | A pet spins in glowing glasses, sheds an oversized Santa hat and leaves with two parrots. |
+| [Shake It Off dance](trends/shake-it-off-dance.md) | Three subway dancers share a row for claps, kicks and shoulder shakes. |
+| [Singing Birthday Cat](trends/singing-birthday-cat.md) | A pet stands upright and sings Happy Birthday while holding a cake with lit candles. |
+| [Sled Crash](trends/sled-crash.md) | A rider shoots off a snowy ledge on a sled and lands in a pine. |
+| [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | A pet reaches toward the lens in a blossom meadow. The Mei Mei variation trades the reach for a solemn sway. |
+| [Snow Trampoline](trends/snow-trampoline.md) | A sprint across a snowy yard ends with a trampoline bounce that sends the runner into a tree. |
+| [Snowfall](trends/snowfall.md) | A dancer spins in a snowy mountain landscape and turns to point at the camera. The final gesture can be fleeting. |
+| [So Mi Like It](trends/so-mi-like-it.md) | Two street dancers keep moving as a hand reaches from behind the camera and tugs at their bags. |
+| [Spin That Coupe](trends/spin-that-coupe.md) | A changing-room pan moves from a seated performer to a phone holder near the door and ends with someone walking toward the lens. |
+| [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | A couple moves through a twirl, a dip and a lift under one warm theatre spotlight. |
+| [Steal Santa’s Gifts](trends/steal-santa-gifts.md) | A runner snatches Santa’s sack and flees down a snowy street. Santa answers with a snowball. |
+| [Step Into 2027](trends/step-into-2027.md) | A giant 2026 goes up in flames on a night road as the walker advances and 2027 lights up behind them. |
+| [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | The Pass the Dutchie routine puts a trio stepping out in a living room or a pair on a theatre stage. |
+| [Touch My Body dance](trends/touch-my-body-dance.md) | Five dancers form a line across a flooded rooftop, with each footfall visible in the water. |

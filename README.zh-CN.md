@@ -1,5 +1,7 @@
 # EveryAITrend Radar · AI 视频梗观察
 
+[浏览全部 57 条梗档案](#梗索引)
+
 **2026 年 12 月 16 日查阅｜Mambo Lupita 可以在转身时换景。** [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) 展示了让宠物接替舞台上小熊的玩法。[DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend) 还提供保留照片原场景的版本。试试先让宠物在走廊里起舞，背对镜头时切到舞台，落脚时对齐两段画面的地面高度。[查看档案](trends/mambo-lupita.md)
 
 两家网站指向同一条 TikTok 线索。原帖日期、播放和点赞尚未核实。
@@ -16,3 +18,67 @@
 [英文主页](README.md) · [研究方法与白名单](METHODOLOGY.md) · [提交线索](CONTRIBUTING.md) · [原版 13 个模板](README.md#template-index) · [模板 CSV](trends.csv)
 
 EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究范围也包括站外玩法。
+
+## 梗索引
+
+按英文名排列，点击名称进入英文档案和公开来源。57 条中，3 条为原有档案，35 条来自本站模板，19 条仅由站外模板补入。2026 年 12 月 16 日为模板查阅日，不能据此认定首发、爆火或热度。相同玩法的不同角色和场景合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+
+| 英文档案 | 玩法 |
+|---|---|
+| [2026 vs 2027](trends/2026-vs-2027.md) | 新旧自己握手告别 |
+| [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
+| [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
+| [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
+| [Bicep Heart](trends/bicep-heart.md) | 卷袖屈臂用手比心 |
+| [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | 大脚怪充当森林向导 |
+| [Blurred Lines dance](trends/blurred-lines-dance.md) | 齐舞举手后轮流上前独舞 |
+| [Cat Transition](trends/cat-transition.md) | 猫爪靠近鱼眼镜头触发卡通猫 |
+| [Charlie Brown dance](trends/charlie-brown-dance.md) | 四人各跳一种卡通舞步 |
+| [Christmas Transition](trends/christmas-transition.md) | 遮镜从居家服换成礼服 |
+| [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | 游戏机入浴的清洗恶作剧 |
+| [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
+| [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
+| [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
+| [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
+| [Glass fruit ASMR](trends/glass-fruit.md) | 玻璃水果切片与果酱拟音 |
+| [Glove Knock](trends/glove-knock.md) | 弹簧拳套打出鼓脸特效 |
+| [Goodbye 2026 Welcome 2027](trends/goodbye-2026-welcome-2027.md) | 从冰蓝旧年走向金色日出 |
+| [Great Teacher Onizuka opening edit](trends/great-teacher-onizuka.md) | 换主角的动画片头剪辑 |
+| [GTA 6 Car Wash](trends/gta-6-car-wash.md) | 洗车擦轮后弹出任务完成 |
+| [Headbop](trends/head-bop.md) | 黑底人头像节拍镜像 |
+| [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | 雪地路口两名窃贼摔倒 |
+| [Hotel Lobby](trends/hotel-lobby.md) | 左右两人同步手势 |
+| [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | 宠物从点餐客变成收银员 |
+| [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | 托腮后侧踢再框脸 |
+| [INMU KING dance](trends/inmu-king-dance.md) | 抱头摆胯再用拇指指向自己 |
+| [JD Habibi dance](trends/jd-habibi-dance.md) | 花径独舞或街头同步抬膝 |
+| [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | 宠物在圣诞树旁闭眼高歌 |
+| [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
+| [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | 厨房并肩舞，托腮拍胸再举手 |
+| [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | 碎花裙门廊独舞 |
+| [Mambo Lupita dance](trends/mambo-lupita.md) | 宠物接替小熊跳交叉步转身 |
+| [Milkshake dance](trends/milkshake-dance.md) | 摆胯甩发转身指镜头 |
+| [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | 集体快拍手后下蹲 |
+| [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | 走过钞票地毯对镜自拍 |
+| [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
+| [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
+| [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |
+| [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
+| [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |
+| [Red Carpet Dance](trends/red-carpet-dance.md) | 朋友铺红毯后主角起舞 |
+| [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | 睡前机器人收手机戴眼罩 |
+| [Santa Gift](trends/santa-gift.md) | 吊车把汽车礼物送上烟囱 |
+| [Santa Hat Pet](trends/santa-hat-pet.md) | 宠物甩帽后和鹦鹉离场 |
+| [Shake It Off dance](trends/shake-it-off-dance.md) | 地铁三人拍手踢腿抖肩 |
+| [Singing Birthday Cat](trends/singing-birthday-cat.md) | 宠物捧蛋糕唱生日歌 |
+| [Sled Crash](trends/sled-crash.md) | 雪橇飞出坡道撞树 |
+| [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | 雪豹伸爪碰镜头 |
+| [Snow Trampoline](trends/snow-trampoline.md) | 雪地蹦床弹向树梢 |
+| [Snowfall](trends/snowfall.md) | 雪山下旋转指向镜头 |
+| [So Mi Like It](trends/so-mi-like-it.md) | 夜街手袋被拉仍不停舞 |
+| [Spin That Coupe](trends/spin-that-coupe.md) | 更衣室摇镜依次揭晓三人 |
+| [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | 聚光灯下双人转圈下腰托举 |
+| [Steal Santa’s Gifts](trends/steal-santa-gifts.md) | 抢走礼物袋后躲雪球 |
+| [Step Into 2027](trends/step-into-2027.md) | 旧年数字燃起后新年亮灯 |
+| [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | 客厅三人踏步或舞台双人舞 |
+| [Touch My Body dance](trends/touch-my-body-dance.md) | 积水屋顶五人齐舞 |
