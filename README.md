@@ -1,10 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 57 format notes](#format-index)
+[Browse all 60 format notes](#format-index)
 
-**16 December 2026 · Mambo Lupita works in two settings.** [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) puts a pet in the bear’s stage routine. [DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend) also lets the pet dance in the room from its photo. Try cutting from hallway to spotlight halfway through the turn. [Shot plan and evidence](trends/mambo-lupita.md)
+**17 December 2026 · Let the taillights carry the transition.** In [Toy Car to Real Car](trends/toy-car-to-real-car.md), the lights come on as a train enters a tunnel. Try holding the lights the same distance apart in the frame. Let the scenery give away the change in scale.
 
-That date marks our review. The TikTok upload date and reach are still unverified.
+Also reviewed on this date are [Phonk Car Edit](trends/phonk-car-edit.md) and [Stones to Castle](trends/stones-to-castle.md). The date records our template review only.
 
 ### Two earlier formats worth borrowing
 
@@ -113,7 +113,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 57 formats by name. Each note links to its evidence and suggests one change to try. The original three notes are joined by 35 EveryAITrend formats and 19 additional formats from MakeViral. The template review on 16 December 2026 documents mechanics only. Casting and setting variants share a note. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 60 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -157,6 +157,7 @@ Browse 57 formats by name. Each note links to its evidence and suggests one chan
 | [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
+| [Phonk Car Edit](trends/phonk-car-edit.md) | A fisheye lens rushes toward a car in a garage. Mirrored panels and wheel close-ups cut to “Essa Botada” before a burnout fills the frame with smoke. |
 | [Red Carpet Dance](trends/red-carpet-dance.md) | One friend unfurls a carpet in Times Square for the other to dance on. |
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | A bedtime robot interrupts scrolling with a comic bop, confiscates the phone and puts the sleeper behind a mask. |
 | [Santa Gift](trends/santa-gift.md) | A car becomes a rooftop present. A crane lowers it onto a chimney, with a helicopter option for the delivery. |
@@ -172,5 +173,7 @@ Browse 57 formats by name. Each note links to its evidence and suggests one chan
 | [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | A couple moves through a twirl, a dip and a lift under one warm theatre spotlight. |
 | [Steal Santa’s Gifts](trends/steal-santa-gifts.md) | A runner snatches Santa’s sack and flees down a snowy street. Santa answers with a snowball. |
 | [Step Into 2027](trends/step-into-2027.md) | A giant 2026 goes up in flames on a night road as the walker advances and 2027 lights up behind them. |
+| [Stones to Castle](trends/stones-to-castle.md) | A figure gathers stones thrown by a crowd. The stones rise into castle walls, and the same face appears in a high window. |
 | [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | The Pass the Dutchie routine puts a trio stepping out in a living room or a pair on a theatre stage. |
 | [Touch My Body dance](trends/touch-my-body-dance.md) | Five dancers form a line across a flooded rooftop, with each footfall visible in the water. |
+| [Toy Car to Real Car](trends/toy-car-to-real-car.md) | A toy car sits on a train windowsill. Its taillights come on in a tunnel, the window slides away and the car grows to full size as it drives into the night. |

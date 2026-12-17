@@ -1,10 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 57 条梗档案](#梗索引)
+[浏览全部 60 条梗档案](#梗索引)
 
-**2026 年 12 月 16 日查阅｜Mambo Lupita 可以在转身时换景。** [AI Trend Club](https://aitrendclub.com/trends/mambo-lupita-dance) 展示了让宠物接替舞台上小熊的玩法。[DoTheTrend](https://dothetrend.ai/templates/mambo-lupita-ai-trend) 还提供保留照片原场景的版本。试试先让宠物在走廊里起舞，背对镜头时切到舞台，落脚时对齐两段画面的地面高度。[查看档案](trends/mambo-lupita.md)
+**2026 年 12 月 17 日查阅｜用尾灯串起两个尺度。** [玩具车变真车](trends/toy-car-to-real-car.md)里，列车开进隧道，窗台上的小车亮起尾灯。试着让两盏灯在画面中的间距保持不变，让观众从周围的景物看出车变大了。
 
-两家网站指向同一条 TikTok 线索。原帖日期、播放和点赞尚未核实。
+同日查阅了[鱼眼汽车剪辑](trends/phonk-car-edit.md)和[石块变城堡](trends/stones-to-castle.md)。日期仅指模板查阅日。
 
 ## 两个有发布日期的案例
 
@@ -21,7 +21,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名排列，点击名称进入英文档案和公开来源。57 条中，3 条为原有档案，35 条来自本站模板，19 条仅由站外模板补入。2026 年 12 月 16 日为模板查阅日，不能据此认定首发、爆火或热度。相同玩法的不同角色和场景合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 60 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -65,6 +65,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |
+| [Phonk Car Edit](trends/phonk-car-edit.md) | 鱼眼镜头推进，镜像分屏切到车轮，烧胎白烟收尾 |
 | [Red Carpet Dance](trends/red-carpet-dance.md) | 朋友铺红毯后主角起舞 |
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | 睡前机器人收手机戴眼罩 |
 | [Santa Gift](trends/santa-gift.md) | 吊车把汽车礼物送上烟囱 |
@@ -80,5 +81,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | 聚光灯下双人转圈下腰托举 |
 | [Steal Santa’s Gifts](trends/steal-santa-gifts.md) | 抢走礼物袋后躲雪球 |
 | [Step Into 2027](trends/step-into-2027.md) | 旧年数字燃起后新年亮灯 |
+| [Stones to Castle](trends/stones-to-castle.md) | 接连捡起人群扔来的石块，石块升起砌成城堡，主角现身高窗 |
 | [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | 客厅三人踏步或舞台双人舞 |
 | [Touch My Body dance](trends/touch-my-body-dance.md) | 积水屋顶五人齐舞 |
+| [Toy Car to Real Car](trends/toy-car-to-real-car.md) | 列车入隧道，窗台上的玩具车亮起尾灯，变成真车驶入夜色 |
