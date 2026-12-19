@@ -26,5 +26,47 @@
     "likes": 3200,
     "method": "indexed_metadata",
     "index_age_label": "4 days ago"
+  },
+  {
+    "slug": "mambo-lupita",
+    "platform": "tiktok",
+    "post_id": "7715165883403996429",
+    "post_url": "https://www.tiktok.com/@0.osito.0/video/7715165883403996429",
+    "channel": "@0.osito.0",
+    "posted_on": null,
+    "reviewed_on": "2026-12-19",
+    "measured_at": "2026-12-19T10:37:16Z",
+    "views": 917400,
+    "likes": 64600,
+    "method": "direct",
+    "index_age_label": null
+  },
+  {
+    "slug": "glass-fruit",
+    "platform": "youtube",
+    "post_id": "uhnfIfI1LKw",
+    "post_url": "https://www.youtube.com/watch?v=uhnfIfI1LKw",
+    "channel": "ForbiddenCuts ASMR",
+    "posted_on": "2025-07-12",
+    "reviewed_on": "2026-12-19",
+    "measured_at": "2026-12-19T10:37:17Z",
+    "views": 252858,
+    "likes": null,
+    "method": "direct",
+    "index_age_label": null
+  },
+  {
+    "slug": "bigfoot-vlog",
+    "platform": "youtube",
+    "post_id": "_LMjUZnr5lo",
+    "post_url": "https://www.youtube.com/watch?v=_LMjUZnr5lo",
+    "channel": "Voesis Studios",
+    "posted_on": "2025-05-28",
+    "reviewed_on": "2026-12-19",
+    "measured_at": "2026-12-19T10:37:18Z",
+    "views": 166037,
+    "likes": null,
+    "method": "direct",
+    "index_age_label": null
   }
 ]

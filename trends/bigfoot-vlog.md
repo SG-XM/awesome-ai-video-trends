@@ -9,6 +9,7 @@ Voesis Studios gives a famously elusive creature a public role as a wilderness g
 - **2025-05-28** · [Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) published the example in our sample.
 - **2025-06-27** · [Further documentation](https://www.youtube.com/watch?v=YWBse79gSy8) describes the format.
 - **2026-12-16** · We reviewed indexed YouTube metadata for this upload. The index showed **166,032 views** and **3,200 likes** and labeled its crawl “4 days ago”. Exact measurement time unknown. This is a cached reading for one video.
+- **2026-12-19T10:37:18Z** · YouTube showed **166,037 views** on this upload. We could not verify an exact like count. The earlier cached reading has no measurement time, so we cannot calculate growth.
 
 Earliest dated evidence in this sample is 2025-05-28. Both dates above come from publication metadata. We have no established origin or breakout date.
 

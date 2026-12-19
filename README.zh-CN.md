@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 60 条梗档案](#梗索引)
+[浏览全部 63 条梗档案](#梗索引)
+
+**2026 年 12 月 19 日查阅｜让椅子多转一拍。** [电竞舞台舞](trends/esports-stage-dance.md)里，选手跃起跳舞。试试固定机位，让空椅子在画面里继续旋转。
+
+同日查阅了[草地动漫歌手](trends/lalala-pipipi.md)和[圣诞帽舞](trends/last-christmas-dance.md)。日期仅指模板查阅日。
 
 **2026 年 12 月 17 日查阅｜用尾灯串起两个尺度。** [玩具车变真车](trends/toy-car-to-real-car.md)里，列车开进隧道，窗台上的小车亮起尾灯。试着让两盏灯在画面中的间距保持不变，让观众从周围的景物看出车变大了。
 
@@ -13,7 +17,7 @@
 | 2025-07-12 | [ForbiddenCuts ASMR](https://www.youtube.com/watch?v=uhnfIfI1LKw) 的合集既有玻璃水果切片，也有玻璃果酱抹吐司。试试在果片变软时把清脆声换成刮擦声。[玻璃水果档案](trends/glass-fruit.md) |
 | 2025-05-28 | [Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) 让大脚怪当森林向导。可以让它教观众追踪脚印，镜头下移才发现脚印是自己留下的。[大脚怪档案](trends/bigfoot-vlog.md) |
 
-创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。目前每条收录视频仅有一份搜索索引缓存读数，实际测量时刻未知。样本日期不能说明起源或爆火时间，暂不排名。
+创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。三条视频各有一次直接读数。两条 YouTube 视频还保留了早期缓存，测量时刻未知，无法据此计算增长。样本日期不能说明起源或爆火时间，暂不排名。
 
 [英文主页](README.md) · [研究方法与白名单](METHODOLOGY.md) · [提交线索](CONTRIBUTING.md) · [原版 13 个模板](README.md#template-index) · [模板 CSV](trends.csv)
 
@@ -21,7 +25,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 60 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 63 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -38,6 +42,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | 游戏机入浴的清洗恶作剧 |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
+| [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
 | [Glass fruit ASMR](trends/glass-fruit.md) | 玻璃水果切片与果酱拟音 |
@@ -55,6 +60,8 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | 宠物在圣诞树旁闭眼高歌 |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | 厨房并肩舞，托腮拍胸再举手 |
+| [Lalala Pipipi](trends/lalala-pipipi.md) | 男孩转头，草地上的动漫歌手仰头闭眼唱歌，朋友的拳头进入特写 |
+| [Last Christmas Dance](trends/last-christmas-dance.md) | 戴圣诞帽的舞者交叉双臂后向前弓步，指向太阳穴，举手后侧倾 |
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | 碎花裙门廊独舞 |
 | [Mambo Lupita dance](trends/mambo-lupita.md) | 宠物接替小熊跳交叉步转身 |
 | [Milkshake dance](trends/milkshake-dance.md) | 摆胯甩发转身指镜头 |
