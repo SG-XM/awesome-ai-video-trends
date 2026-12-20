@@ -1,0 +1,21 @@
+# Cat Guardian Anime
+
+A shadow slips out of a wall poster while the owner sleeps. The house cat grows into a giant and fights it off.
+
+## Try a variation
+
+Keep a bedside lamp in view so the cat’s change in size is easy to see.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/cat-guardian-anime-ai-trend)
+
+Reviewed 2026-12-20. The template describes the routine. Its review date establishes no publication, origin or breakout date.
+
+## Related upload
+
+MakeViral links to this example. The caption describes a cat on night duty while everyone sleeps.
+
+**2026-12-20T10:42:22Z** · [TikTok post](https://www.tiktok.com/@nexa_tech83/video/7720333306469911821) showed **16,900 views** and **505 likes**. These counts cover only this upload.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

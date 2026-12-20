@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 63 format notes](#format-index)
+[Browse all 68 format notes](#format-index)
+
+**20 December 2026 · Let the door hide the cut.** In [Partition (45 Minutes)](trends/partition-45-minutes.md), the runner comes back out of the hotel room in evening wear. Try keeping the doorframe fixed across the cut.
+
+We also reviewed [Feliz Navi-Dollars](trends/feliz-navi-dollars.md), [Barking News](trends/barking-news.md), [Cat Guardian Anime](trends/cat-guardian-anime.md) and [Human Printer](trends/human-printer.md). The date marks our review. [Post history](data/observations.csv) includes a second direct reading for [Mambo Lupita](trends/mambo-lupita.md).
 
 **19 December 2026 · Give the chair a second beat.** In [Esports Stage Dance](trends/esports-stage-dance.md), the player leaps up to dance. Try keeping the empty chair in frame as it spins.
 
@@ -117,7 +121,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 63 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 68 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -125,9 +129,11 @@ Browse 63 formats by name. Each note links to its evidence and suggests one chan
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
 | [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
+| [Barking News](trends/barking-news.md) | A dog in a tie barks the headlines at a news desk. The broadcast cuts to the same dog in scuba gear reporting underwater. |
 | [Bicep Heart](trends/bicep-heart.md) | A sleeve goes up and a curved hand completes a heart against a flexed arm. |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3. |
 | [Blurred Lines dance](trends/blurred-lines-dance.md) | Two or three friends raise their arms in sync before taking turns at the front of the group. |
+| [Cat Guardian Anime](trends/cat-guardian-anime.md) | A shadow slips out of a wall poster while the owner sleeps. The house cat grows into a giant and fights it off. |
 | [Cat Transition](trends/cat-transition.md) | A cat rises from a white floor and reaches into a fisheye lens as black cartoon cats appear on the beat. |
 | [Charlie Brown dance](trends/charlie-brown-dance.md) | Four friends each repeat a different Peanuts party move to the same piano tune. |
 | [Christmas Transition](trends/christmas-transition.md) | A palm covers the camera at home and uncovers a glittering gown beside a Christmas tree. |
@@ -135,6 +141,7 @@ Browse 63 formats by name. Each note links to its evidence and suggests one chan
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
+| [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
 | [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
 | [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
 | [Glass fruit ASMR](trends/glass-fruit.md) | The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR. |
@@ -145,6 +152,7 @@ Browse 63 formats by name. Each note links to its evidence and suggests one chan
 | [Headbop](trends/head-bop.md) | Four floating heads of different sizes bounce against black and flip their arrangement halfway through. |
 | [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | A pedestrian stands between two burglars at a snowy crossing. Both fall and the pedestrian strolls away. |
 | [Hotel Lobby](trends/hotel-lobby.md) | Two performers share a wide frame and mirror the timing of each other’s hand and arm gestures. |
+| [Human Printer](trends/human-printer.md) | A giant printer draws a person through its rollers. A bystander holds up a flat, life-size copy for the crowd. |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | A pet pleads for a burger at the counter and reappears on the other side wearing a cashier’s cap. |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | The Who’s Your Bias chorus moves from a chin gesture to high kicks and hands framing the face. |
 | [INMU KING dance](trends/inmu-king-dance.md) | The dancer bounces with hands behind the head and brings both thumbs toward the chest. |
@@ -162,6 +170,7 @@ Browse 63 formats by name. Each note links to its evidence and suggests one chan
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
 | [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |
+| [Partition (45 Minutes)](trends/partition-45-minutes.md) | A runner in casual clothes ducks into a hotel room and steps back into the hallway in evening wear on the 45-minute cue. |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | A fisheye lens rushes toward a car in a garage. Mirrored panels and wheel close-ups cut to “Essa Botada” before a burnout fills the frame with smoke. |

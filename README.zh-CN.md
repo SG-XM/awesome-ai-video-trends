@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 63 条梗档案](#梗索引)
+[浏览全部 68 条梗档案](#梗索引)
+
+**2026 年 12 月 20 日查阅｜把剪辑点藏在门后。** [酒店走廊换装](trends/partition-45-minutes.md)里，主角跑进房间，换上盛装再走出来。试着让门框在切镜前后保持原位，用出门时的慢步衬托进门时的匆忙。
+
+同日查阅了[圣诞数钱谐音梗](trends/feliz-navi-dollars.md)、[狗狗播新闻](trends/barking-news.md)、[守夜巨猫](trends/cat-guardian-anime.md)和[等身打印机](trends/human-printer.md)。日期仅指查阅日。
 
 **2026 年 12 月 19 日查阅｜让椅子多转一拍。** [电竞舞台舞](trends/esports-stage-dance.md)里，选手跃起跳舞。试试固定机位，让空椅子在画面里继续旋转。
 
@@ -17,7 +21,7 @@
 | 2025-07-12 | [ForbiddenCuts ASMR](https://www.youtube.com/watch?v=uhnfIfI1LKw) 的合集既有玻璃水果切片，也有玻璃果酱抹吐司。试试在果片变软时把清脆声换成刮擦声。[玻璃水果档案](trends/glass-fruit.md) |
 | 2025-05-28 | [Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) 让大脚怪当森林向导。可以让它教观众追踪脚印，镜头下移才发现脚印是自己留下的。[大脚怪档案](trends/bigfoot-vlog.md) |
 
-创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。三条视频各有一次直接读数。两条 YouTube 视频还保留了早期缓存，测量时刻未知，无法据此计算增长。样本日期不能说明起源或爆火时间，暂不排名。
+创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。七条视频有直接读数，其中 [Mambo Lupita](trends/mambo-lupita.md) 已复采一次。两条 YouTube 视频还保留了早期缓存，测量时刻未知，无法据此计算增长。样本日期不能说明起源或爆火时间，暂不排名。
 
 [英文主页](README.md) · [研究方法与白名单](METHODOLOGY.md) · [提交线索](CONTRIBUTING.md) · [原版 13 个模板](README.md#template-index) · [模板 CSV](trends.csv)
 
@@ -25,7 +29,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 63 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 68 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -33,9 +37,11 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
 | [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
+| [Barking News](trends/barking-news.md) | 狗主播在演播室汪汪播报，切到水下又穿着潜水服出镜 |
 | [Bicep Heart](trends/bicep-heart.md) | 卷袖屈臂用手比心 |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | 大脚怪充当森林向导 |
 | [Blurred Lines dance](trends/blurred-lines-dance.md) | 齐舞举手后轮流上前独舞 |
+| [Cat Guardian Anime](trends/cat-guardian-anime.md) | 主人熟睡时黑影爬出海报，家猫变大迎战 |
 | [Cat Transition](trends/cat-transition.md) | 猫爪靠近鱼眼镜头触发卡通猫 |
 | [Charlie Brown dance](trends/charlie-brown-dance.md) | 四人各跳一种卡通舞步 |
 | [Christmas Transition](trends/christmas-transition.md) | 遮镜从居家服换成礼服 |
@@ -43,6 +49,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
+| [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
 | [Glass fruit ASMR](trends/glass-fruit.md) | 玻璃水果切片与果酱拟音 |
@@ -53,6 +60,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Headbop](trends/head-bop.md) | 黑底人头像节拍镜像 |
 | [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | 雪地路口两名窃贼摔倒 |
 | [Hotel Lobby](trends/hotel-lobby.md) | 左右两人同步手势 |
+| [Human Printer](trends/human-printer.md) | 人被巨型打印机卷入，旁人举起等身纸像 |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | 宠物从点餐客变成收银员 |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | 托腮后侧踢再框脸 |
 | [INMU KING dance](trends/inmu-king-dance.md) | 抱头摆胯再用拇指指向自己 |
@@ -70,6 +78,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
 | [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |
+| [Partition (45 Minutes)](trends/partition-45-minutes.md) | 便装跑进酒店房间，踩着四十五分钟的唱词换盛装走出 |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | 鱼眼镜头推进，镜像分屏切到车轮，烧胎白烟收尾 |
