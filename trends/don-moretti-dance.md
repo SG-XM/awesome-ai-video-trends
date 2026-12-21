@@ -1,0 +1,22 @@
+# Don Moretti Dance
+
+A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti.
+
+## Try a variation
+
+Hold the camera still and let the dancers retreat until both pairs of shoes enter the shot on the same beat.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/don-moretti-mafia-boss-dance-ai-trend)
+
+Reviewed 2026-12-21. The template documents the routine. Its publication date, the format’s origin and any breakout date remain unknown.
+
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:16Z** · [@crystel_dolly on TikTok](https://www.tiktok.com/@crystel_dolly/video/7719878942232071431) showed **1,800,000 views** and **97,900 likes**.
+- **2026-12-21T10:39:15Z** · [@may_linville05 on TikTok](https://www.tiktok.com/@may_linville05/video/7719896392105381126) showed **3,000,000 views** and **138,500 likes**.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

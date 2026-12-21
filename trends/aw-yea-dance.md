@@ -1,0 +1,22 @@
+# Aw Yea Dance
+
+Dancers in matching pajamas swing their arms, turn sideways and lift their elbows on each “aw yea.” The solo version keeps the same cues.
+
+## Try a variation
+
+Have the pair face opposite ways on the turn so their elbows meet in the middle of the frame.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/aw-yea-dance-ai-trend)
+
+Reviewed 2026-12-21. The template documents the routine. Its publication date, the format’s origin and any breakout date remain unknown.
+
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:15Z** · [@kkdoitttt on TikTok](https://www.tiktok.com/@kkdoitttt/video/7720815944221674783) showed **1,500,000 views** and **203,700 likes**.
+- **2026-12-21T10:39:15Z** · [@darko4prez on TikTok](https://www.tiktok.com/@darko4prez/video/7721025894462016781) showed **345,200 views** and **51,200 likes**.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

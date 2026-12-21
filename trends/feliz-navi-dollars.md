@@ -18,4 +18,10 @@ The caption mentions a bank transfer and credits sad alex. The post shares its a
 
 **2026-12-20T10:40:04Z** · [TikTok post](https://www.tiktok.com/@dianarantamaki/video/7720620248478633238) showed **436,600 views** and **35,100 likes**. These counts cover only this upload.
 
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:16Z** · [@dianarantamaki on TikTok](https://www.tiktok.com/@dianarantamaki/video/7720620248478633238) showed **526,300 views** and **41,000 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

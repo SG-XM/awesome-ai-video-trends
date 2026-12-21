@@ -1,0 +1,22 @@
+# Nerf Championship Fall 2026 League
+
+A pet in foam dart gear slides down a dirt bank to stop a hiker. The pet announces that the park is closed for a tournament.
+
+## Try a variation
+
+Frame the encounter from the hiker’s height. Tilt down after the warning to reveal how small the official is.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/nerf-championship-ai-trend)
+
+Reviewed 2026-12-21. The template documents the routine. Its publication date, the format’s origin and any breakout date remain unknown.
+
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:18Z** · [@wilson716_ on TikTok](https://www.tiktok.com/@wilson716_/video/7716911180429708574) showed **733,600 views** and **88,600 likes**.
+- **2026-12-21T10:39:18Z** · [@mr.whiskerzlovesyou on TikTok](https://www.tiktok.com/@mr.whiskerzlovesyou/video/7719670435356478734) showed **1,500,000 views** and **185,600 likes**.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

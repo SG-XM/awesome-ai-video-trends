@@ -18,4 +18,10 @@ The caption names Partition and the 45-minute cue.
 
 **2026-12-20T10:40:04Z** · [TikTok post](https://www.tiktok.com/@keturahandress/video/7711212214685912334) showed **774,400 views** and **171,200 likes**. These counts cover only this upload.
 
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:17Z** · [@keturahandress on TikTok](https://www.tiktok.com/@keturahandress/video/7711212214685912334) showed **791,700 views** and **174,400 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

@@ -12,4 +12,10 @@ Match the round studio microphone to a bubble in the first underwater frame.
 
 Reviewed 2026-12-20. The template describes the routine. Its review date establishes no publication, origin or breakout date.
 
+## Direct readings on 21 December 2026
+
+Each count covers one upload.
+
+- **2026-12-21T10:39:16Z** · [@barkingnewstv on TikTok](https://www.tiktok.com/@barkingnewstv/video/7718045480214678791) showed **3,100,000 views** and **639,500 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

@@ -10,6 +10,7 @@ The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and 
 - **2025-08-15** · [Further documentation](https://blog.youtube/culture-and-trends/trending-now-august-2025/) describes the format.
 - **2026-12-16** · We reviewed indexed YouTube metadata for this upload. The index showed **252,288 views** and **1,900 likes** and labeled its crawl “4 days ago”. Exact measurement time unknown. This is a cached reading for one video.
 - **2026-12-19T10:37:17Z** · YouTube showed **252,858 views** on this upload. We could not verify an exact like count. The earlier cached reading has no measurement time, so we cannot calculate growth.
+- **2026-12-21T10:39:31Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **252,941 views**. The exact like count was unavailable.
 
 Earliest dated evidence in this sample is 2025-07-12. Both dates above come from publication metadata. We have no established origin or breakout date.
 

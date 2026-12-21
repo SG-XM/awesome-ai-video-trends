@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 68 条梗档案](#梗索引)
+[浏览全部 73 条梗档案](#梗索引)
+
+**2026 年 12 月 21 日查阅｜让舞者自己拉开景别。** [Don Moretti 双人舞](trends/don-moretti-dance.md)从自拍特写变成走廊全身舞。试试固定机位，让两人后退到鞋子同时入镜。
+
+同日查阅了[睡衣抬肘舞](trends/aw-yea-dance.md)、[小鬼当家加油站齐舞](trends/home-alone-whoopty-dance.md)、[真爱至上楼梯舞](trends/love-actually-dance.md)和[宠物封园赛](trends/nerf-championship.md)。[单帖记录](data/observations.csv)新增 10 条首采、7 条复采。日期仅指查阅日。
 
 **2026 年 12 月 20 日查阅｜把剪辑点藏在门后。** [酒店走廊换装](trends/partition-45-minutes.md)里，主角跑进房间，换上盛装再走出来。试着让门框在切镜前后保持原位，用出门时的慢步衬托进门时的匆忙。
 
@@ -21,7 +25,7 @@
 | 2025-07-12 | [ForbiddenCuts ASMR](https://www.youtube.com/watch?v=uhnfIfI1LKw) 的合集既有玻璃水果切片，也有玻璃果酱抹吐司。试试在果片变软时把清脆声换成刮擦声。[玻璃水果档案](trends/glass-fruit.md) |
 | 2025-05-28 | [Voesis Studios](https://www.youtube.com/watch?v=_LMjUZnr5lo) 让大脚怪当森林向导。可以让它教观众追踪脚印，镜头下移才发现脚印是自己留下的。[大脚怪档案](trends/bigfoot-vlog.md) |
 
-创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。七条视频有直接读数，其中 [Mambo Lupita](trends/mambo-lupita.md) 已复采一次。两条 YouTube 视频还保留了早期缓存，测量时刻未知，无法据此计算增长。样本日期不能说明起源或爆火时间，暂不排名。
+创作者可以直接借用镜头思路，编辑可逐条查证，研究者可按 slug 关联[梗档案](data/trends.csv)和[单帖记录](data/observations.csv)。17 条视频有直接读数，其中 7 条已有多次直接读数。两条 YouTube 视频还保留了早期缓存，测量时刻未知，无法据此计算增长。样本日期不能说明起源或爆火时间，暂不排名。
 
 [英文主页](README.md) · [研究方法与白名单](METHODOLOGY.md) · [提交线索](CONTRIBUTING.md) · [原版 13 个模板](README.md#template-index) · [模板 CSV](trends.csv)
 
@@ -29,13 +33,14 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 68 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 73 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | 新旧自己握手告别 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
+| [Aw Yea Dance](trends/aw-yea-dance.md) | 同款睡衣双人舞或独舞，摆臂侧转，跟着口号抬肘 |
 | [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
 | [Barking News](trends/barking-news.md) | 狗主播在演播室汪汪播报，切到水下又穿着潜水服出镜 |
 | [Bicep Heart](trends/bicep-heart.md) | 卷袖屈臂用手比心 |
@@ -47,6 +52,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Christmas Transition](trends/christmas-transition.md) | 遮镜从居家服换成礼服 |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | 游戏机入浴的清洗恶作剧 |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
+| [Don Moretti Dance](trends/don-moretti-dance.md) | 双人自拍露出红玫瑰，两人后退，在酒店走廊起舞 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
@@ -59,6 +65,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [GTA 6 Car Wash](trends/gta-6-car-wash.md) | 洗车擦轮后弹出任务完成 |
 | [Headbop](trends/head-bop.md) | 黑底人头像节拍镜像 |
 | [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | 雪地路口两名窃贼摔倒 |
+| [Home Alone Whoopty Dance](trends/home-alone-whoopty-dance.md) | 夜间加油站里男孩和两名窃贼排成一列齐舞，含 Hit the Quan 版 |
 | [Hotel Lobby](trends/hotel-lobby.md) | 左右两人同步手势 |
 | [Human Printer](trends/human-printer.md) | 人被巨型打印机卷入，旁人举起等身纸像 |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | 宠物从点餐客变成收银员 |
@@ -71,10 +78,12 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Lalala Pipipi](trends/lalala-pipipi.md) | 男孩转头，草地上的动漫歌手仰头闭眼唱歌，朋友的拳头进入特写 |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | 戴圣诞帽的舞者交叉双臂后向前弓步，指向太阳穴，举手后侧倾 |
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | 碎花裙门廊独舞 |
+| [Love Actually Dance](trends/love-actually-dance.md) | 独舞者走下楼梯，穿过走廊和红椅房间，最后指向镜头 |
 | [Mambo Lupita dance](trends/mambo-lupita.md) | 宠物接替小熊跳交叉步转身 |
 | [Milkshake dance](trends/milkshake-dance.md) | 摆胯甩发转身指镜头 |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | 集体快拍手后下蹲 |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | 走过钞票地毯对镜自拍 |
+| [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | 宠物穿着泡沫弹装备滑下土坡，拦住徒步者宣布公园因比赛封闭 |
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
 | [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |

@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 68 format notes](#format-index)
+[Browse all 73 format notes](#format-index)
+
+**21 December 2026 · Let the dancers widen the shot.** In [Don Moretti Dance](trends/don-moretti-dance.md), a selfie becomes a hallway duet. Try staying still behind the camera as the pair step back into full view.
+
+We also reviewed [Aw Yea Dance](trends/aw-yea-dance.md), [Home Alone Whoopty Dance](trends/home-alone-whoopty-dance.md), [Love Actually Dance](trends/love-actually-dance.md) and [Nerf Championship](trends/nerf-championship.md). [Post history](data/observations.csv) adds ten first readings and seven repeat checks. The date marks our review.
 
 **20 December 2026 · Let the door hide the cut.** In [Partition (45 Minutes)](trends/partition-45-minutes.md), the runner comes back out of the hotel room in evening wear. Try keeping the doorframe fixed across the cut.
 
@@ -121,13 +125,14 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 68 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 73 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | Two versions of one person meet across a split frame, shake hands and part with a suitcase. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
+| [Aw Yea Dance](trends/aw-yea-dance.md) | Dancers in matching pajamas swing their arms, turn sideways and lift their elbows on each “aw yea.” The solo version keeps the same cues. |
 | [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
 | [Barking News](trends/barking-news.md) | A dog in a tie barks the headlines at a news desk. The broadcast cuts to the same dog in scuba gear reporting underwater. |
 | [Bicep Heart](trends/bicep-heart.md) | A sleeve goes up and a curved hand completes a heart against a flexed arm. |
@@ -139,6 +144,7 @@ Browse 68 formats by name. Each note links to its evidence and suggests one chan
 | [Christmas Transition](trends/christmas-transition.md) | A palm covers the camera at home and uncovers a glittering gown beside a Christmas tree. |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | A bathtub selfie reveals a console going into the water. Another version plays the cleaning joke at a kitchen sink. |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
+| [Don Moretti Dance](trends/don-moretti-dance.md) | A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
@@ -151,6 +157,7 @@ Browse 68 formats by name. Each note links to its evidence and suggests one chan
 | [GTA 6 Car Wash](trends/gta-6-car-wash.md) | A car rinse and wheel scrub earn a game-style mission completion screen. |
 | [Headbop](trends/head-bop.md) | Four floating heads of different sizes bounce against black and flip their arrangement halfway through. |
 | [Home Alone New York Prank](trends/home-alone-new-york-prank.md) | A pedestrian stands between two burglars at a snowy crossing. Both fall and the pedestrian strolls away. |
+| [Home Alone Whoopty Dance](trends/home-alone-whoopty-dance.md) | At a gas station after dark, a boy in red and two burglars line up by a van and dance together. Hit the Quan is another version of the trio routine. |
 | [Hotel Lobby](trends/hotel-lobby.md) | Two performers share a wide frame and mirror the timing of each other’s hand and arm gestures. |
 | [Human Printer](trends/human-printer.md) | A giant printer draws a person through its rollers. A bystander holds up a flat, life-size copy for the crowd. |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | A pet pleads for a burger at the counter and reappears on the other side wearing a cashier’s cap. |
@@ -163,10 +170,12 @@ Browse 68 formats by name. Each note links to its evidence and suggests one chan
 | [Lalala Pipipi](trends/lalala-pipipi.md) | A boy turns his head. On a sunny lawn, an anime singer tips their face up, squeezes their eyes shut and sings. A friend’s fist enters the close-up. |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | A dancer in a Santa hat uncrosses their arms, lunges toward the lens and points to their temple. Both hands go up before a final lean. |
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | A dancer in a floral dress and boots twists a raised knee and drops into a squat on porch steps in one take. |
+| [Love Actually Dance](trends/love-actually-dance.md) | In the Hugh Grant Dance, a soloist dances downstairs, crosses a teal hallway and enters a room with red chairs before pointing at the camera. |
 | [Mambo Lupita dance](trends/mambo-lupita.md) | Both tools let a pet take the place of a dancing bear. AI Trend Club describes crossing steps and a turn. DoTheTrend also offers a version that keeps the setting of the input photo. |
 | [Milkshake dance](trends/milkshake-dance.md) | Arm pumps and hip sways lead into a sharp hair flip and a point toward the viewer. |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | A line of dancers moves from quick claps to a raised arm, a hair flip and a low squat. |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | The subject walks across a floor covered in bills and poses with a phone at a large mirror. |
+| [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | A pet in foam dart gear slides down a dirt bank to stop a hiker. The pet announces that the park is closed for a tournament. |
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
 | [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |
