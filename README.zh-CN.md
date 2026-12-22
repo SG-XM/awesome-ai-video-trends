@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 73 条梗档案](#梗索引)
+[浏览全部 78 条梗档案](#梗索引)
+
+**2026 年 12 月 22 日查阅｜谁先笑谁输。** [餐桌索吻双人梗](trends/sini-dekat-aku.md)里，一人嘟嘴凑近，另一人面无表情地盯着镜头。试着让后者在对方嘟嘴时用吸管慢慢喝一口。
+
+同日查阅了[小圣诞老人撞屏](trends/flying-santa-baby.md)、[床上吃炸鸡](trends/fried-chicken-in-bed.md)、[兰迪跳步出门舞](trends/randy-dance.md)和[推开 2027 年的门](trends/entering-2027-meme.md)。日期仅指模板查阅日，本次没有新增可核实的单帖读数。
 
 **2026 年 12 月 21 日查阅｜让舞者自己拉开景别。** [Don Moretti 双人舞](trends/don-moretti-dance.md)从自拍特写变成走廊全身舞。试试固定机位，让两人后退到鞋子同时入镜。
 
@@ -33,7 +37,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 73 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 78 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -54,9 +58,12 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | 双人自拍露出红玫瑰，两人后退，在酒店走廊起舞 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
+| [Entering 2027 Meme](trends/entering-2027-meme.md) | 猫拿着蜡烛和扫帚推开写着 2027 的门，黑暗里还有一扇同样的门 |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
+| [Flying Santa Baby](trends/flying-santa-baby.md) | 小圣诞老人从雪中落下，脸贴屏幕送祝福，随后咯咯笑 |
+| [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | 床上吃炸鸡，刚咬一口就喊烫，手臂猛地扬起 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
 | [Glass fruit ASMR](trends/glass-fruit.md) | 玻璃水果切片与果酱拟音 |
 | [Glove Knock](trends/glove-knock.md) | 弹簧拳套打出鼓脸特效 |
@@ -91,12 +98,14 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | 鱼眼镜头推进，镜像分屏切到车轮，烧胎白烟收尾 |
+| [Randy Dance](trends/randy-dance.md) | 舞者在酒吧里蹦跳、腾空劈叉，再一蹦一跳出门，循环重来 |
 | [Red Carpet Dance](trends/red-carpet-dance.md) | 朋友铺红毯后主角起舞 |
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | 睡前机器人收手机戴眼罩 |
 | [Santa Gift](trends/santa-gift.md) | 吊车把汽车礼物送上烟囱 |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | 宠物甩帽后和鹦鹉离场 |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | 地铁三人拍手踢腿抖肩 |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | 宠物捧蛋糕唱生日歌 |
+| [Sini Dekat Aku](trends/sini-dekat-aku.md) | 餐桌旁两人挽着手，一人对嘴说情话、嘟嘴索吻，另一人面无表情看镜头 |
 | [Sled Crash](trends/sled-crash.md) | 雪橇飞出坡道撞树 |
 | [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | 雪豹伸爪碰镜头 |
 | [Snow Trampoline](trends/snow-trampoline.md) | 雪地蹦床弹向树梢 |

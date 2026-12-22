@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 73 format notes](#format-index)
+[Browse all 78 format notes](#format-index)
+
+**22 December 2026 · Hold the straight face.** In [Sini Dekat Aku](trends/sini-dekat-aku.md), one partner puckers up while the other looks into the lens. Try timing a slow sip to the kiss.
+
+We also reviewed [Flying Santa Baby](trends/flying-santa-baby.md), [Fried Chicken in Bed](trends/fried-chicken-in-bed.md), [Randy Dance](trends/randy-dance.md) and [Entering 2027 Meme](trends/entering-2027-meme.md). The date marks our template review. We have no new verified post counts.
 
 **21 December 2026 · Let the dancers widen the shot.** In [Don Moretti Dance](trends/don-moretti-dance.md), a selfie becomes a hallway duet. Try staying still behind the camera as the pair step back into full view.
 
@@ -125,7 +129,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 73 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 78 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -146,9 +150,12 @@ Browse 73 formats by name. Each note links to its evidence and suggests one chan
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
+| [Entering 2027 Meme](trends/entering-2027-meme.md) | A cat carrying a candle and a broom edges open a door marked 2027. In the darkness beyond it stands another door with the same number. |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
 | [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
+| [Flying Santa Baby](trends/flying-santa-baby.md) | In Baby Santa Falls on the Screen, a tiny Santa drops through the snow and lands face first against the screen. A Christmas greeting gives way to giggles. |
+| [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | In Fresh Piece of Chicken, a diner reclines in bed behind a bubbling fryer. One bite of a wing prompts a cry of “Hot!” and an arm shoots up. |
 | [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
 | [Glass fruit ASMR](trends/glass-fruit.md) | The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR. |
 | [Glove Knock](trends/glove-knock.md) | Red and blue cartoon gloves take turns popping up from below a face until the cheeks puff up. |
@@ -183,12 +190,14 @@ Browse 73 formats by name. Each note links to its evidence and suggests one chan
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | A fisheye lens rushes toward a car in a garage. Mirrored panels and wheel close-ups cut to “Essa Botada” before a burnout fills the frame with smoke. |
+| [Randy Dance](trends/randy-dance.md) | The Randy Marsh Dance loops a barroom exit. The dancer hops, leaps into a midair split and skips out through the door. |
 | [Red Carpet Dance](trends/red-carpet-dance.md) | One friend unfurls a carpet in Times Square for the other to dance on. |
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | A bedtime robot interrupts scrolling with a comic bop, confiscates the phone and puts the sleeper behind a mask. |
 | [Santa Gift](trends/santa-gift.md) | A car becomes a rooftop present. A crane lowers it onto a chimney, with a helicopter option for the delivery. |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | A pet spins in glowing glasses, sheds an oversized Santa hat and leaves with two parrots. |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | Three subway dancers share a row for claps, kicks and shoulder shakes. |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | A pet stands upright and sings Happy Birthday while holding a cake with lit candles. |
+| [Sini Dekat Aku](trends/sini-dekat-aku.md) | In the Sayangku Cintaku Manisku duet, two people sit arm in arm at a restaurant. One mouths endearments and puckers up while the other stares straight into the camera. |
 | [Sled Crash](trends/sled-crash.md) | A rider shoots off a snowy ledge on a sled and lands in a pine. |
 | [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | A pet reaches toward the lens in a blossom meadow. The Mei Mei variation trades the reach for a solemn sway. |
 | [Snow Trampoline](trends/snow-trampoline.md) | A sprint across a snowy yard ends with a trampoline bounce that sends the runner into a tree. |
