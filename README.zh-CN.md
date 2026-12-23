@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 78 条梗档案](#梗索引)
+[浏览全部 83 条梗档案](#梗索引)
+
+**2026 年 12 月 23 日查阅｜看脚下。** [科目三](trends/kemusan-dance.md)里，舞者双膝左右摇摆，脚却几乎不挪。试着让舞者踩着地砖接缝起舞，观众就能看清这点反差。
+
+同日查阅了[雪地托腮舞](trends/snow-dance.md)、[体育场主唱换人](trends/dejame-sobre-los-labios.md)、[三人揉肚舞](trends/soba-que-soba.md)和[屋顶小狗回嘴](trends/dont-put-too-much-weight-on-it.md)。日期仅指模板查阅日，本次没有新增可核实的单帖读数。
 
 **2026 年 12 月 22 日查阅｜谁先笑谁输。** [餐桌索吻双人梗](trends/sini-dekat-aku.md)里，一人嘟嘴凑近，另一人面无表情地盯着镜头。试着让后者在对方嘟嘴时用吸管慢慢喝一口。
 
@@ -37,7 +41,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 78 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 83 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -56,8 +60,10 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Christmas Transition](trends/christmas-transition.md) | 遮镜从居家服换成礼服 |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | 游戏机入浴的清洗恶作剧 |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
+| [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | 体育场舞台上，主唱手持话筒演唱《Hasta Mañana》，身后戴牛仔帽的乐手拉着手风琴 |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | 双人自拍露出红玫瑰，两人后退，在酒店走廊起舞 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
+| [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | 画外音提醒屋顶别承重太多，站在石板屋顶边缘的狗对着镜头回嘴 |
 | [Entering 2027 Meme](trends/entering-2027-meme.md) | 猫拿着蜡烛和扫帚推开写着 2027 的门，黑暗里还有一扇同样的门 |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
@@ -81,6 +87,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [JD Habibi dance](trends/jd-habibi-dance.md) | 花径独舞或街头同步抬膝 |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | 宠物在圣诞树旁闭眼高歌 |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
+| [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | 科目三舞者双脚几乎不挪，屈膝左右摇摆，扭胯甩腕，双臂向外摆开 |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | 厨房并肩舞，托腮拍胸再举手 |
 | [Lalala Pipipi](trends/lalala-pipipi.md) | 男孩转头，草地上的动漫歌手仰头闭眼唱歌，朋友的拳头进入特写 |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | 戴圣诞帽的舞者交叉双臂后向前弓步，指向太阳穴，举手后侧倾 |
@@ -107,9 +114,11 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | 宠物捧蛋糕唱生日歌 |
 | [Sini Dekat Aku](trends/sini-dekat-aku.md) | 餐桌旁两人挽着手，一人对嘴说情话、嘟嘴索吻，另一人面无表情看镜头 |
 | [Sled Crash](trends/sled-crash.md) | 雪橇飞出坡道撞树 |
+| [Snow Dance (Lonely Lonely Dance)](trends/snow-dance.md) | 雪地街头独舞，左右摇摆、甩手、轻踢，接着双拳托腮 |
 | [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | 雪豹伸爪碰镜头 |
 | [Snow Trampoline](trends/snow-trampoline.md) | 雪地蹦床弹向树梢 |
 | [Snowfall](trends/snowfall.md) | 雪山下旋转指向镜头 |
+| [Soba Que Soba](trends/soba-que-soba.md) | 一人领舞，两人站在后排，数到三后一起摇摆，踩着节拍揉肚子 |
 | [So Mi Like It](trends/so-mi-like-it.md) | 夜街手袋被拉仍不停舞 |
 | [Spin That Coupe](trends/spin-that-coupe.md) | 更衣室摇镜依次揭晓三人 |
 | [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | 聚光灯下双人转圈下腰托举 |

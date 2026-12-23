@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 78 format notes](#format-index)
+[Browse all 83 format notes](#format-index)
+
+**23 December 2026 · Watch the shoes.** In [Kemusan](trends/kemusan-dance.md), the knees rock from side to side while the feet barely move. Try lining up the shoes with a seam in the pavement.
+
+We also reviewed [Snow Dance](trends/snow-dance.md), [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md), [Soba Que Soba](trends/soba-que-soba.md) and [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md). The date marks our template review. We have no new verified post counts.
 
 **22 December 2026 · Hold the straight face.** In [Sini Dekat Aku](trends/sini-dekat-aku.md), one partner puckers up while the other looks into the lens. Try timing a slow sip to the kiss.
 
@@ -129,7 +133,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 78 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 83 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -148,8 +152,10 @@ Browse 78 formats by name. Each note links to its evidence and suggests one chan
 | [Christmas Transition](trends/christmas-transition.md) | A palm covers the camera at home and uncovers a glittering gown beside a Christmas tree. |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | A bathtub selfie reveals a console going into the water. Another version plays the cleaning joke at a kitchen sink. |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
+| [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | A singer takes the lead on a stadium stage for Grupo Límite’s Hasta Mañana. Behind the singer, a musician in a cowboy hat plays accordion. |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
+| [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | A warning about the weight on a slate roof prompts an indignant reply. In the Dog on a Roof version, a dog at the edge of the roof mouths the retort to camera. |
 | [Entering 2027 Meme](trends/entering-2027-meme.md) | A cat carrying a candle and a broom edges open a door marked 2027. In the darkness beyond it stands another door with the same number. |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
@@ -173,6 +179,7 @@ Browse 78 formats by name. Each note links to its evidence and suggests one chan
 | [JD Habibi dance](trends/jd-habibi-dance.md) | A solo dancer smiles on a flower path. In the street duet, two dancers lift their knees together. |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | A pet sits beside a Christmas tree and sings Jingle Bell Rock with eyes squeezed shut. |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | A nighttime pizza handoff turns into a tipping sketch, with a second hundred-dollar bill as the reveal. |
+| [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | In Kemusan (科目三), the feet barely travel. The dancer rocks bent knees from side to side, twists at the hips and flicks the wrists as the arms swing out. |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | The kitchen dance also called El Trend del Rod pairs a chin touch and chest pat with rolling forearms and a final overhead pose. |
 | [Lalala Pipipi](trends/lalala-pipipi.md) | A boy turns his head. On a sunny lawn, an anime singer tips their face up, squeezes their eyes shut and sings. A friend’s fist enters the close-up. |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | A dancer in a Santa hat uncrosses their arms, lunges toward the lens and points to their temple. Both hands go up before a final lean. |
@@ -199,9 +206,11 @@ Browse 78 formats by name. Each note links to its evidence and suggests one chan
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | A pet stands upright and sings Happy Birthday while holding a cake with lit candles. |
 | [Sini Dekat Aku](trends/sini-dekat-aku.md) | In the Sayangku Cintaku Manisku duet, two people sit arm in arm at a restaurant. One mouths endearments and puckers up while the other stares straight into the camera. |
 | [Sled Crash](trends/sled-crash.md) | A rider shoots off a snowy ledge on a sled and lands in a pine. |
+| [Snow Dance (Lonely Lonely Dance)](trends/snow-dance.md) | A solo dancer sways and flicks both hands on a snowy street, adds a small kick, then tucks both fists under the chin. |
 | [Snow Leopard Paws at You](trends/snow-leopard-paws-at-you.md) | A pet reaches toward the lens in a blossom meadow. The Mei Mei variation trades the reach for a solemn sway. |
 | [Snow Trampoline](trends/snow-trampoline.md) | A sprint across a snowy yard ends with a trampoline bounce that sends the runner into a tree. |
 | [Snowfall](trends/snowfall.md) | A dancer spins in a snowy mountain landscape and turns to point at the camera. The final gesture can be fleeting. |
+| [Soba Que Soba](trends/soba-que-soba.md) | One dancer leads with two behind. The trio counts to three, sways together and rubs their bellies on the beat. |
 | [So Mi Like It](trends/so-mi-like-it.md) | Two street dancers keep moving as a hand reaches from behind the camera and tugs at their bags. |
 | [Spin That Coupe](trends/spin-that-coupe.md) | A changing-room pan moves from a seated performer to a phone holder near the door and ends with someone walking toward the lens. |
 | [SRK couple dance](trends/srk-ai-couple-dance-trend.md) | A couple moves through a twirl, a dip and a lift under one warm theatre spotlight. |
