@@ -18,4 +18,8 @@ Each count covers one upload.
 
 - **2026-12-21T10:39:16Z** · [@barkingnewstv on TikTok](https://www.tiktok.com/@barkingnewstv/video/7718045480214678791) showed **3,100,000 views** and **639,500 likes**.
 
+## Direct readings on 24 December 2026
+
+- **2026-12-24T10:38:31Z** · [@barkingnewstv on TikTok](https://www.tiktok.com/@barkingnewstv/video/7718045480214678791) showed **4,200,000 views** and **858,200 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

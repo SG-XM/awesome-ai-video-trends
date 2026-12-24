@@ -1,0 +1,23 @@
+# Dancing Barbie (Barbie Dance)
+
+A doll in pink struts away from the camera, then breaks into a hip-swinging dance between office desks as other dolls cheer.
+
+## Try a variation
+
+Let the first desk hide the dancer’s hips until the opening in the aisle reveals the swing.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/dancing-barbie-ai-trend)
+
+Reviewed 2026-12-24. The template describes the sequence. Publication, origin and breakout dates remain unknown.
+
+## Direct readings on 24 December 2026
+
+The captions link these posts to the theme. The template supplies the choreography or staging. Each count covers one upload.
+
+- **2026-12-24T10:38:27Z** · [@zaraza_sueta on TikTok](https://www.tiktok.com/@zaraza_sueta/video/7715500619989142791) showed **331,600 views** and **10,800 likes**.
+- **2026-12-24T10:38:27Z** · [@_ka_t_te__ on TikTok](https://www.tiktok.com/@_ka_t_te__/video/7714696049079700757) showed **64,800 views** and **738 likes**.
+- **2026-12-24T10:38:27Z** · [@eicarlosofc on TikTok](https://www.tiktok.com/@eicarlosofc/video/7718613692648082709) showed **53,100 views** and **750 likes**.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

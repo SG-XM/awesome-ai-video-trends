@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 83 条梗档案](#梗索引)
+[浏览全部 88 条梗档案](#梗索引)
+
+**2026 年 12 月 24 日查阅｜盯住鞋尖。** [复古时装摆拍](trends/archive-fashion-pose.md)里，搭档伸手把摆错的腿推回原位。试着让鞋尖悄悄偏回去，看看谁先发现。
+
+同日查阅了[球场滑步](trends/jubi-slide.md)、[办公室芭比舞](trends/dancing-barbie.md)、[袋鼠超市装人](trends/kangaroo-pouch.md)和[新年单身宣言](trends/2027-is-coming-buddy.md)。[单帖记录](data/observations.csv)新增 6 条首次读数，另复采 15 条旧帖。日期仅指查阅日。
 
 **2026 年 12 月 23 日查阅｜看脚下。** [科目三](trends/kemusan-dance.md)里，舞者双膝左右摇摆，脚却几乎不挪。试着让舞者踩着地砖接缝起舞，观众就能看清这点反差。
 
@@ -41,12 +45,14 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 83 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 88 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | 新旧自己握手告别 |
+| [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | 对镜头劝朋友新年保持单身、努力赚钱，理理头发就走 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
+| [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | 两人坐着摆造型，一人反复摆错腿，搭档直接上手纠正 |
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | 同款睡衣双人舞或独舞，摆臂侧转，跟着口号抬肘 |
 | [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
@@ -60,6 +66,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Christmas Transition](trends/christmas-transition.md) | 遮镜从居家服换成礼服 |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | 游戏机入浴的清洗恶作剧 |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
+| [Dancing Barbie (Barbie Dance)](trends/dancing-barbie.md) | 粉衣玩偶背对镜头走进办公室，在同伴欢呼中扭胯起舞 |
 | [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | 体育场舞台上，主唱手持话筒演唱《Hasta Mañana》，身后戴牛仔帽的乐手拉着手风琴 |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | 双人自拍露出红玫瑰，两人后退，在酒店走廊起舞 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
@@ -86,6 +93,8 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [INMU KING dance](trends/inmu-king-dance.md) | 抱头摆胯再用拇指指向自己 |
 | [JD Habibi dance](trends/jd-habibi-dance.md) | 花径独舞或街头同步抬膝 |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | 宠物在圣诞树旁闭眼高歌 |
+| [Jubi Slide (Slickback)](trends/jubi-slide.md) | 舞者在球场上连续横移，双脚看起来像悬在草皮上 |
+| [Kangaroo Pouch (Get Scooped Up in the Store)](trends/kangaroo-pouch.md) | 超市里巨型袋鼠把人倒着塞进育儿袋，等双脚消失才跳走 |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | 科目三舞者双脚几乎不挪，屈膝左右摇摆，扭胯甩腕，双臂向外摆开 |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | 厨房并肩舞，托腮拍胸再举手 |

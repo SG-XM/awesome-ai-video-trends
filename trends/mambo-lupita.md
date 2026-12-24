@@ -21,4 +21,8 @@ Keep the turn and change the room. Start in a hallway and land the last step und
 
 Use the same pet and camera height in both clips. Cut when the dancer faces away. Check that the paws touch the floor at the same height on either side of the cut.
 
+## Direct readings on 24 December 2026
+
+- **2026-12-24T10:38:29Z** · [@0.osito.0 on TikTok](https://www.tiktok.com/@0.osito.0/video/7715165883403996429) showed **971,100 views** and **67,900 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

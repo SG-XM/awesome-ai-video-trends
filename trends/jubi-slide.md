@@ -1,0 +1,21 @@
+# Jubi Slide (Slickback)
+
+A dancer travels sideways across a football field in one take. The footwork makes the shoes appear to float over the turf.
+
+## Try a variation
+
+Keep a painted yard line in the foreground so each sideways glide has a fixed point of reference.
+
+## Public template evidence
+
+[MakeViral](https://www.makeviral.ai/templates/jubi-slide-ai-trend)
+
+Reviewed 2026-12-24. The template describes the sequence. Publication, origin and breakout dates remain unknown.
+
+## Direct readings on 24 December 2026
+
+The captions link these posts to the theme. The template supplies the choreography or staging. Each count covers one upload.
+
+- **2026-12-24T10:38:27Z** · [@nfl on TikTok](https://www.tiktok.com/@nfl/video/7721818616370400525) showed **2,900,000 views** and **480,200 likes**.
+
+[English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

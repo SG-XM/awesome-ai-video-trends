@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 83 format notes](#format-index)
+[Browse all 88 format notes](#format-index)
+
+**24 December 2026 · Watch the toes.** In [Archive Fashion Pose](trends/archive-fashion-pose.md), one friend pushes the other’s legs into place. Try letting a toe slip out of line again and see who notices first.
+
+We also reviewed [Jubi Slide](trends/jubi-slide.md), [Dancing Barbie](trends/dancing-barbie.md), [Kangaroo Pouch](trends/kangaroo-pouch.md) and [2027 Is Coming Buddy](trends/2027-is-coming-buddy.md). [Post history](data/observations.csv) adds six first readings and fifteen repeat checks. The date marks our review.
 
 **23 December 2026 · Watch the shoes.** In [Kemusan](trends/kemusan-dance.md), the knees rock from side to side while the feet barely move. Try lining up the shoes with a seam in the pavement.
 
@@ -133,12 +137,14 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 83 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 88 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | Two versions of one person meet across a split frame, shake hands and part with a suitcase. |
+| [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | A speaker faces the camera, advises a friend to stay single and get rich in 2027, smooths their hair and walks away. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
+| [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | Two friends sit for a fashion pose. One keeps getting the leg angle wrong until the other pushes the legs into position. |
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | Dancers in matching pajamas swing their arms, turn sideways and lift their elbows on each “aw yea.” The solo version keeps the same cues. |
 | [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
@@ -152,6 +158,7 @@ Browse 83 formats by name. Each note links to its evidence and suggests one chan
 | [Christmas Transition](trends/christmas-transition.md) | A palm covers the camera at home and uncovers a glittering gown beside a Christmas tree. |
 | [Cleaning My Boyfriend’s PS5](trends/cleaning-my-boyfriends-ps5.md) | A bathtub selfie reveals a console going into the water. Another version plays the cleaning joke at a kitchen sink. |
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
+| [Dancing Barbie (Barbie Dance)](trends/dancing-barbie.md) | A doll in pink struts away from the camera, then breaks into a hip-swinging dance between office desks as other dolls cheer. |
 | [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | A singer takes the lead on a stadium stage for Grupo Límite’s Hasta Mañana. Behind the singer, a musician in a cowboy hat plays accordion. |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
@@ -178,6 +185,8 @@ Browse 83 formats by name. Each note links to its evidence and suggests one chan
 | [INMU KING dance](trends/inmu-king-dance.md) | The dancer bounces with hands behind the head and brings both thumbs toward the chest. |
 | [JD Habibi dance](trends/jd-habibi-dance.md) | A solo dancer smiles on a flower path. In the street duet, two dancers lift their knees together. |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | A pet sits beside a Christmas tree and sings Jingle Bell Rock with eyes squeezed shut. |
+| [Jubi Slide (Slickback)](trends/jubi-slide.md) | A dancer travels sideways across a football field in one take. The footwork makes the shoes appear to float over the turf. |
+| [Kangaroo Pouch (Get Scooped Up in the Store)](trends/kangaroo-pouch.md) | A giant kangaroo packs someone headfirst into its pouch in a supermarket. It waits for the feet to disappear before hopping away. |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | A nighttime pizza handoff turns into a tipping sketch, with a second hundred-dollar bill as the reveal. |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | In Kemusan (科目三), the feet barely travel. The dancer rocks bent knees from side to side, twists at the hips and flicks the wrists as the arms swing out. |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | The kitchen dance also called El Trend del Rod pairs a chin touch and chest pat with rolling forearms and a final overhead pose. |
