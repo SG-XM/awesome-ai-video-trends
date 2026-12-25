@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 88 条梗档案](#梗索引)
+[浏览全部 92 条梗档案](#梗索引)
+
+**2026 年 12 月 25 日查阅｜等一个眼神。** [泥塘滑倒](trends/muddy-pond-fall.md)里，落水的人站起来直盯镜头。试试等水波平了再切镜。
+
+同日查阅了[兔爪跳步舞](trends/german-flow-dance.md)、[烟散现车](trends/firecracker-car.md)和[刺客上班第一天](trends/first-day-as-an-assassin.md)。[单帖记录](data/observations.csv)新增 3 条首次读数，另复采 23 条旧帖。日期仅指查阅日。
 
 **2026 年 12 月 24 日查阅｜盯住鞋尖。** [复古时装摆拍](trends/archive-fashion-pose.md)里，搭档伸手把摆错的腿推回原位。试着让鞋尖悄悄偏回去，看看谁先发现。
 
@@ -45,7 +49,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 88 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 92 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -75,9 +79,12 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
+| [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | 夜里空街上鞭炮炸响，烟雾散开，原地多了一辆亮着大灯的车。 |
+| [First Day as an Assassin](trends/first-day-as-an-assassin.md) | 新手刺客用手指搅了下毒饮料，顺口舔了舔手指，愣了一下就跑出画面。 |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | 小圣诞老人从雪中落下，脸贴屏幕送祝福，随后咯咯笑 |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | 床上吃炸鸡，刚咬一口就喊烫，手臂猛地扬起 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
+| [German Flow Dance (C Skip Dance)](trends/german-flow-dance.md) | 双手弯成兔爪，轻踢几下，再用高抬腿的 C Skip 跳步收尾。 |
 | [Glass fruit ASMR](trends/glass-fruit.md) | 玻璃水果切片与果酱拟音 |
 | [Glove Knock](trends/glove-knock.md) | 弹簧拳套打出鼓脸特效 |
 | [Goodbye 2026 Welcome 2027](trends/goodbye-2026-welcome-2027.md) | 从冰蓝旧年走向金色日出 |
@@ -106,6 +113,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Milkshake dance](trends/milkshake-dance.md) | 摆胯甩发转身指镜头 |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | 集体快拍手后下蹲 |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | 走过钞票地毯对镜自拍 |
+| [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | 沿泥岸小心挪步却滑进池塘，浑身湿透地站起来盯着镜头。 |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | 宠物穿着泡沫弹装备滑下土坡，拦住徒步者宣布公园因比赛封闭 |
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |

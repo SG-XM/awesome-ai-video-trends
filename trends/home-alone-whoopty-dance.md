@@ -22,4 +22,8 @@ Each count covers one upload.
 
 - **2026-12-24T10:38:33Z** · [@machinesgonewild on TikTok](https://www.tiktok.com/@machinesgonewild/video/7720420109516328205) showed **5,400,000 views** and **662,100 likes**.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:03Z** · [@machinesgonewild on TikTok](https://www.tiktok.com/@machinesgonewild/video/7720420109516328205) showed **5,500,000 views** and **669,600 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

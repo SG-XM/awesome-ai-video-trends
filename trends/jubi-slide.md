@@ -18,4 +18,8 @@ The captions link these posts to the theme. The template supplies the choreograp
 
 - **2026-12-24T10:38:27Z** · [@nfl on TikTok](https://www.tiktok.com/@nfl/video/7721818616370400525) showed **2,900,000 views** and **480,200 likes**.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:01Z** · [@nfl on TikTok](https://www.tiktok.com/@nfl/video/7721818616370400525) showed **3,200,000 views** and **537,000 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

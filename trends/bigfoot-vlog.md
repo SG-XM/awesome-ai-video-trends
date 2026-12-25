@@ -22,4 +22,8 @@ Have Bigfoot teach viewers to spot tracks. Tilt down to reveal the trail leads s
 
 Record one confident line before the tilt. Leave two beats of forest sound for the audience to recognize the footprints before the guide does.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:04Z** · [YouTube post](https://www.youtube.com/watch?v=_LMjUZnr5lo) showed **166,269 views** and **3,233 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

@@ -28,4 +28,8 @@ Each count covers one upload.
 
 - **2026-12-24T10:38:29Z** · [@nexa_tech83 on TikTok](https://www.tiktok.com/@nexa_tech83/video/7720333306469911821) showed **58,900 views** and **2,420 likes**.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:04Z** · [@nexa\_tech83 on TikTok](https://www.tiktok.com/@nexa_tech83/video/7720333306469911821) showed **62,200 views** and **2,569 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

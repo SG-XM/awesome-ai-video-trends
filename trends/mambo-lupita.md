@@ -25,4 +25,8 @@ Use the same pet and camera height in both clips. Cut when the dancer faces away
 
 - **2026-12-24T10:38:29Z** · [@0.osito.0 on TikTok](https://www.tiktok.com/@0.osito.0/video/7715165883403996429) showed **971,100 views** and **67,900 likes**.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:04Z** · [@0.osito.0 on TikTok](https://www.tiktok.com/@0.osito.0/video/7715165883403996429) showed **974,100 views** and **68,100 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

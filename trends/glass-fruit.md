@@ -22,4 +22,8 @@ Make the first slice ring like glass. Let the second soften into jam with a quie
 
 Lock a macro shot on one pear. Put the sound change on the frame where the slice bends. Play it once muted to check whether the texture change still reads.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:04Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,076 views** and **1,904 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

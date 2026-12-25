@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 88 format notes](#format-index)
+[Browse all 92 format notes](#format-index)
+
+**25 December 2026 · Wait for the stare.** In [Muddy Pond Fall](trends/muddy-pond-fall.md), the walker gets back up and looks straight at us. Try holding the shot until the ripples disappear.
+
+We also reviewed [German Flow Dance](trends/german-flow-dance.md), [Firecracker Car](trends/firecracker-car.md) and [First Day as an Assassin](trends/first-day-as-an-assassin.md). [Post history](data/observations.csv) adds three first readings and 23 repeat readings. The date marks our review.
 
 **24 December 2026 · Watch the toes.** In [Archive Fashion Pose](trends/archive-fashion-pose.md), one friend pushes the other’s legs into place. Try letting a toe slip out of line again and see who notices first.
 
@@ -137,7 +141,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 88 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 92 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -167,9 +171,12 @@ Browse 88 formats by name. Each note links to its evidence and suggests one chan
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
 | [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
+| [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | A firecracker bursts on an empty street at night. As the smoke clears, a parked car comes into view with its headlights on. |
+| [First Day as an Assassin](trends/first-day-as-an-assassin.md) | A rookie assassin stirs a poisoned drink with a finger, absentmindedly licks it, freezes and runs out of frame. |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | In Baby Santa Falls on the Screen, a tiny Santa drops through the snow and lands face first against the screen. A Christmas greeting gives way to giggles. |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | In Fresh Piece of Chicken, a diner reclines in bed behind a bubbling fryer. One bite of a wing prompts a cry of “Hot!” and an arm shoots up. |
 | [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
+| [German Flow Dance (C Skip Dance)](trends/german-flow-dance.md) | The dancer curls both hands like bunny paws, adds small kicks and finishes with high C skips. |
 | [Glass fruit ASMR](trends/glass-fruit.md) | The ForbiddenCuts ASMR compilation describes both slicing transparent fruit and spreading glass fruit jam on toast. YouTube later grouped glass fruit and gemstone spreads under surreal ASMR. |
 | [Glove Knock](trends/glove-knock.md) | Red and blue cartoon gloves take turns popping up from below a face until the cheeks puff up. |
 | [Goodbye 2026 Welcome 2027](trends/goodbye-2026-welcome-2027.md) | A walker crosses from icy blue 2026 digits to a gold 2027 above the clouds and opens both arms at sunrise. |
@@ -198,6 +205,7 @@ Browse 88 formats by name. Each note links to its evidence and suggests one chan
 | [Milkshake dance](trends/milkshake-dance.md) | Arm pumps and hip sways lead into a sharp hair flip and a point toward the viewer. |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | A line of dancers moves from quick claps to a raised arm, a hair flip and a low squat. |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | The subject walks across a floor covered in bills and poses with a phone at a large mirror. |
+| [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | A walker takes careful steps along a muddy bank, slips into the pond and stands up dripping wet to stare at the camera. |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | A pet in foam dart gear slides down a dirt bank to stop a hiker. The pet announces that the park is closed for a tournament. |
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |

@@ -24,4 +24,9 @@ Each count covers one upload.
 - **2026-12-24T10:38:36Z** · [@wilson716_ on TikTok](https://www.tiktok.com/@wilson716_/video/7716911180429708574) showed **790,500 views** and **93,100 likes**.
 - **2026-12-24T10:38:36Z** · [@mr.whiskerzlovesyou on TikTok](https://www.tiktok.com/@mr.whiskerzlovesyou/video/7719670435356478734) showed **1,500,000 views** and **189,600 likes**.
 
+## Direct readings on 25 December 2026
+
+- **2026-12-25T10:39:01Z** · [@mr.whiskerzlovesyou on TikTok](https://www.tiktok.com/@mr.whiskerzlovesyou/video/7719670435356478734) showed **1,500,000 views** and **190,400 likes**.
+- **2026-12-25T10:39:02Z** · [@wilson716\_ on TikTok](https://www.tiktok.com/@wilson716_/video/7716911180429708574) showed **797,700 views** and **93,500 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)
