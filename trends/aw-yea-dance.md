@@ -29,4 +29,9 @@ Each count covers one upload.
 - **2026-12-25T10:39:03Z** · [@darko4prez on TikTok](https://www.tiktok.com/@darko4prez/video/7721025894462016781) showed **424,900 views** and **62,500 likes**.
 - **2026-12-25T10:39:03Z** · [@kkdoitttt on TikTok](https://www.tiktok.com/@kkdoitttt/video/7720815944221674783) showed **2,100,000 views** and **283,600 likes**.
 
+## Direct readings on 26 December 2026
+
+- **2026-12-26T10:39:10Z** · [@kkdoitttt on TikTok](https://www.tiktok.com/@kkdoitttt/video/7720815944221674783) showed **2,300,000 views** and **301,500 likes**.
+- **2026-12-26T10:39:10Z** · [@darko4prez on TikTok](https://www.tiktok.com/@darko4prez/video/7721025894462016781) showed **443,700 views** and **65,100 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

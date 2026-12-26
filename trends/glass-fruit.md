@@ -26,4 +26,10 @@ Lock a macro shot on one pear. Put the sound change on the frame where the slice
 
 - **2026-12-25T10:39:04Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,076 views** and **1,904 likes**.
 
+## Direct readings on 26 December 2026
+
+The public count before pressing Like was one lower than the previous reading.
+
+- **2026-12-26T10:39:09Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,103 views** and **1,903 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

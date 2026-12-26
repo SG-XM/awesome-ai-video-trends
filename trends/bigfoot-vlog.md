@@ -26,4 +26,10 @@ Record one confident line before the tilt. Leave two beats of forest sound for t
 
 - **2026-12-25T10:39:04Z** · [YouTube post](https://www.youtube.com/watch?v=_LMjUZnr5lo) showed **166,269 views** and **3,233 likes**.
 
+## Direct readings on 26 December 2026
+
+The public count before pressing Like was one lower than the previous reading.
+
+- **2026-12-26T10:39:09Z** · [YouTube post](https://www.youtube.com/watch?v=_LMjUZnr5lo) showed **166,290 views** and **3,232 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

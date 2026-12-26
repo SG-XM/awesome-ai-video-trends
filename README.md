@@ -1,6 +1,10 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 92 format notes](#format-index)
+[Browse all 94 format notes](#format-index)
+
+**26 December 2026 · Watch the quiet friend.** In [Korktuk Door Trend](trends/bir-sey-soyleyecegiz-de-korktuk.md), one friend scrambles to explain the doorbell prank. Try giving the other a sideways glance.
+
+We also reviewed [Are You Real Estate Agents?](trends/are-you-real-estate-agents.md). [Post history](data/observations.csv) adds five first readings, including two [roof variants](trends/dont-put-too-much-weight-on-it.md), and 25 repeat readings. The date marks our review.
 
 **25 December 2026 · Wait for the stare.** In [Muddy Pond Fall](trends/muddy-pond-fall.md), the walker gets back up and looks straight at us. Try holding the shot until the ripples disappear.
 
@@ -141,7 +145,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 92 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 94 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -149,12 +153,14 @@ Browse 92 formats by name. Each note links to its evidence and suggests one chan
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | A speaker faces the camera, advises a friend to stay single and get rich in 2027, smooths their hair and walks away. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | Two friends sit for a fashion pose. One keeps getting the leg angle wrong until the other pushes the legs into position. |
+| [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | A buyer mentions $50,000 in cash and an 800 credit score. One agent shuts the car door on the other and leads the buyer toward the house. |
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | Dancers in matching pajamas swing their arms, turn sideways and lift their elbows on each “aw yea.” The solo version keeps the same cues. |
 | [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
 | [Barking News](trends/barking-news.md) | A dog in a tie barks the headlines at a news desk. The broadcast cuts to the same dog in scuba gear reporting underwater. |
 | [Bicep Heart](trends/bicep-heart.md) | A sleeve goes up and a curved hand completes a heart against a flexed arm. |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3. |
+| [Bir Şey Söyleyeceğiz de Korktuk (Korktuk Door Trend)](trends/bir-sey-soyleyecegiz-de-korktuk.md) | A door swings open on two suspected doorbell pranksters. One runs back with a hand on their forehead to explain while the other stands behind them, playing innocent. |
 | [Blurred Lines dance](trends/blurred-lines-dance.md) | Two or three friends raise their arms in sync before taking turns at the front of the group. |
 | [Cat Guardian Anime](trends/cat-guardian-anime.md) | A shadow slips out of a wall poster while the owner sleeps. The house cat grows into a giant and fights it off. |
 | [Cat Transition](trends/cat-transition.md) | A cat rises from a white floor and reaches into a fisheye lens as black cartoon cats appear on the beat. |

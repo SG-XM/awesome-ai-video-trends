@@ -12,4 +12,11 @@ Keep the dog still through the warning, then give it a sharp head tilt on the fi
 
 Reviewed 2026-12-23. The description supports the action sequence. Publication, origin and breakout dates remain unknown.
 
+## Direct readings on 26 December 2026
+
+MakeViral links the Staffy version by @tysonthestaffy_ and the elf toy version by @johnnywg6. Both post pages list the same sound ID.
+
+- **2026-12-26T10:39:15Z** · [@tysonthestaffy\_ on TikTok](https://www.tiktok.com/@tysonthestaffy_/video/7719931822083198230) showed **2,100,000 views** and **190,300 likes**.
+- **2026-12-26T10:39:15Z** · [@johnnywg6 on TikTok](https://www.tiktok.com/@johnnywg6/video/7719480232369065238) showed **1,300,000 views** and **65,700 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

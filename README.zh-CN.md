@@ -1,6 +1,10 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 92 条梗档案](#梗索引)
+[浏览全部 94 条梗档案](#梗索引)
+
+**2026 年 12 月 26 日查阅｜看没说话的那位。** [门铃恶作剧被抓现行](trends/bir-sey-soyleyecegiz-de-korktuk.md)里，一人急忙找借口，试着让身后的搭档偷偷瞥他一眼。
+
+今天还查阅了[现金买家与抢客经纪人](trends/are-you-real-estate-agents.md)。[帖子记录](data/observations.csv)新增 5 条首采、25 条复采，其中两条首采归入已有的[屋顶承重梗](trends/dont-put-too-much-weight-on-it.md)。
 
 **2026 年 12 月 25 日查阅｜等一个眼神。** [泥塘滑倒](trends/muddy-pond-fall.md)里，落水的人站起来直盯镜头。试试等水波平了再切镜。
 
@@ -49,7 +53,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 92 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 94 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -57,12 +61,14 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | 对镜头劝朋友新年保持单身、努力赚钱，理理头发就走 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | 两人坐着摆造型，一人反复摆错腿，搭档直接上手纠正 |
+| [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | 买家说有五万现金、信用分八百，一名经纪人立刻关上车门挡住同伴，笑着带买家去看房。 |
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | 同款睡衣双人舞或独舞，摆臂侧转，跟着口号抬肘 |
 | [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
 | [Barking News](trends/barking-news.md) | 狗主播在演播室汪汪播报，切到水下又穿着潜水服出镜 |
 | [Bicep Heart](trends/bicep-heart.md) | 卷袖屈臂用手比心 |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | 大脚怪充当森林向导 |
+| [Bir Şey Söyleyeceğiz de Korktuk (Korktuk Door Trend)](trends/bir-sey-soyleyecegiz-de-korktuk.md) | 门突然打开，一人捂着额头跑回来解释，另一人站在身后装无辜。 |
 | [Blurred Lines dance](trends/blurred-lines-dance.md) | 齐舞举手后轮流上前独舞 |
 | [Cat Guardian Anime](trends/cat-guardian-anime.md) | 主人熟睡时黑影爬出海报，家猫变大迎战 |
 | [Cat Transition](trends/cat-transition.md) | 猫爪靠近鱼眼镜头触发卡通猫 |
