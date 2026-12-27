@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 94 format notes](#format-index)
+[Browse all 97 format notes](#format-index)
+
+**27 December 2026 · Match the phone angle.** In [New Year Same Me](trends/new-year-same-me.md), the cat changes years without changing habits. Compare the lighter toss in [2027 Fire](trends/2027-fire.md) with the sinking stone digits in [2027 Lake Transition](trends/2027-lake.md). We checked 31 tracked posts and could verify no new counts.
 
 **26 December 2026 · Watch the quiet friend.** In [Korktuk Door Trend](trends/bir-sey-soyleyecegiz-de-korktuk.md), one friend scrambles to explain the doorbell prank. Try giving the other a sideways glance.
 
@@ -145,12 +147,14 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 94 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 97 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | Two versions of one person meet across a split frame, shake hands and part with a suitcase. |
+| [2027 Fire](trends/2027-fire.md) | A close-up of a lighter widens to show someone sitting on a sports car. They toss the lighter and the giant 2027 behind them bursts into flames. |
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | A speaker faces the camera, advises a friend to stay single and get rich in 2027, smooths their hair and walks away. |
+| [2027 Lake Transition](trends/2027-lake.md) | A jumper cracks the stone digits of 2026 underfoot. They sink into the lake and a golden 2027 rises from below to lift the jumper out. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | Two friends sit for a fashion pose. One keeps getting the leg angle wrong until the other pushes the legs into position. |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | A buyer mentions $50,000 in cash and an 800 credit score. One agent shuts the car door on the other and leads the buyer toward the house. |
@@ -213,6 +217,7 @@ Browse 94 formats by name. Each note links to its evidence and suggests one chan
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | The subject walks across a floor covered in bills and poses with a phone at a large mirror. |
 | [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | A walker takes careful steps along a muddy bank, slips into the pond and stands up dripping wet to stare at the camera. |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | A pet in foam dart gear slides down a dirt bank to stop a hiker. The pet announces that the park is closed for a tournament. |
+| [New Year Same Me](trends/new-year-same-me.md) | At midnight a cat drags its duvet from the 2026 side of a sofa to the 2027 side and settles back into the same pose with its phone. |
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
 | [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |

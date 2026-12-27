@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 94 条梗档案](#梗索引)
+[浏览全部 97 条梗档案](#梗索引)
+
+**2026 年 12 月 27 日查阅｜手机角度别变。** [跨年照旧刷手机](trends/new-year-same-me.md)的猫挪了个窝，习惯一点没变。另两种跨年拍法是[抛打火机点燃 2027](trends/2027-fire.md)和[跳碎湖面上的 2026](trends/2027-lake.md)。今天复查了 31 条已跟踪单帖，未能核实新读数。
 
 **2026 年 12 月 26 日查阅｜看没说话的那位。** [门铃恶作剧被抓现行](trends/bir-sey-soyleyecegiz-de-korktuk.md)里，一人急忙找借口，试着让身后的搭档偷偷瞥他一眼。
 
@@ -53,12 +55,14 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 94 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 97 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
 | [2026 vs 2027](trends/2026-vs-2027.md) | 新旧自己握手告别 |
+| [2027 Fire](trends/2027-fire.md) | 打火机特写拉远，露出坐在跑车引擎盖上的人。打火机一抛，身后的巨型 2027 燃起大火。 |
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | 对镜头劝朋友新年保持单身、努力赚钱，理理头发就走 |
+| [2027 Lake Transition](trends/2027-lake.md) | 主角在湖面的石雕 2026 上跳到数字碎裂下沉，水下升起金色的 2027，把人托出水面。 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | 两人坐着摆造型，一人反复摆错腿，搭档直接上手纠正 |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | 买家说有五万现金、信用分八百，一名经纪人立刻关上车门挡住同伴，笑着带买家去看房。 |
@@ -121,6 +125,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | 走过钞票地毯对镜自拍 |
 | [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | 沿泥岸小心挪步却滑进池塘，浑身湿透地站起来盯着镜头。 |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | 宠物穿着泡沫弹装备滑下土坡，拦住徒步者宣布公园因比赛封闭 |
+| [New Year Same Me](trends/new-year-same-me.md) | 跨年倒数结束，猫拖着被子从沙发的 2026 那边爬到 2027 这边，换回原来的姿势继续看手机。 |
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
 | [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |
