@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 97 条梗档案](#梗索引)
+[浏览全部 99 条梗档案](#梗索引)
+
+**2026 年 12 月 28 日查阅｜什么时候让观众看见 7？** [冰湖猫换数字](trends/ice-cat-2027.md)把 7 藏在水下，等猫捞起来才揭晓。[背着 7 登雪山](trends/entering-2027-pet.md)则从开场就让观众看见猫背上的 7。[单帖记录](data/observations.csv)新增 3 条首次读数，复采 28 条旧帖，另有 3 条旧帖未能核实新读数。
 
 **2026 年 12 月 27 日查阅｜手机角度别变。** [跨年照旧刷手机](trends/new-year-same-me.md)的猫挪了个窝，习惯一点没变。另两种跨年拍法是[抛打火机点燃 2027](trends/2027-fire.md)和[跳碎湖面上的 2026](trends/2027-lake.md)。今天复查了 31 条已跟踪单帖，未能核实新读数。
 
@@ -55,7 +57,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 97 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 99 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -86,6 +88,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
 | [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | 画外音提醒屋顶别承重太多，站在石板屋顶边缘的狗对着镜头回嘴 |
 | [Entering 2027 Meme](trends/entering-2027-meme.md) | 猫拿着蜡烛和扫帚推开写着 2027 的门，黑暗里还有一扇同样的门 |
+| [Entering 2027 Pet](trends/entering-2027-pet.md) | 猫背着石头刻的 7 爬上雪山，把山顶的 6 推下去，再把 7 立到空位上。 |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | 选手从电竞椅上跃起，面向看台跳舞 |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | 圣诞愿望对口型，先比数钱手势，再摊开双手接谐音梗 |
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
@@ -106,6 +109,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Hotel Lobby](trends/hotel-lobby.md) | 左右两人同步手势 |
 | [Human Printer](trends/human-printer.md) | 人被巨型打印机卷入，旁人举起等身纸像 |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | 宠物从点餐客变成收银员 |
+| [Ice Cat 2027](trends/ice-cat-2027.md) | 猫把冰雕 6 朝镜头扔来，趴在冰洞边等了一会儿，捞出一个 7，拼成 2027。 |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | 托腮后侧踢再框脸 |
 | [INMU KING dance](trends/inmu-king-dance.md) | 抱头摆胯再用拇指指向自己 |
 | [JD Habibi dance](trends/jd-habibi-dance.md) | 花径独舞或街头同步抬膝 |

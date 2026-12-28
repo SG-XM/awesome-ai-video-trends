@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 97 format notes](#format-index)
+[Browse all 99 format notes](#format-index)
+
+**28 December 2026 · When do we see the 7?** [Ice Cat 2027](trends/ice-cat-2027.md) keeps it underwater until the reveal. [Entering 2027 Pet](trends/entering-2027-pet.md) shows it on the climber’s back from the start. [Post history](data/observations.csv) adds three first readings and 28 repeat readings. Three tracked posts had no verifiable new counts.
 
 **27 December 2026 · Match the phone angle.** In [New Year Same Me](trends/new-year-same-me.md), the cat changes years without changing habits. Compare the lighter toss in [2027 Fire](trends/2027-fire.md) with the sinking stone digits in [2027 Lake Transition](trends/2027-lake.md). We checked 31 tracked posts and could verify no new counts.
 
@@ -147,7 +149,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 97 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 99 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -178,6 +180,7 @@ Browse 97 formats by name. Each note links to its evidence and suggests one chan
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
 | [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | A warning about the weight on a slate roof prompts an indignant reply. In the Dog on a Roof version, a dog at the edge of the roof mouths the retort to camera. |
 | [Entering 2027 Meme](trends/entering-2027-meme.md) | A cat carrying a candle and a broom edges open a door marked 2027. In the darkness beyond it stands another door with the same number. |
+| [Entering 2027 Pet](trends/entering-2027-pet.md) | A cat hauls a stone 7 up a snowy slope, pushes the 6 off the summit and plants the 7 in its place. |
 | [Esports Stage Dance](trends/esports-stage-dance.md) | A player sits behind glowing monitors on an esports stage, then springs out of the gaming chair to dance for the crowd. |
 | [Feliz Navi-Dollars](trends/feliz-navi-dollars.md) | In the kitchen version of All I Want for Christmas Is Money, the performer lip-syncs a holiday wish, makes a cash gesture and spreads both hands for the pun. |
 | [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
@@ -198,6 +201,7 @@ Browse 97 formats by name. Each note links to its evidence and suggests one chan
 | [Hotel Lobby](trends/hotel-lobby.md) | Two performers share a wide frame and mirror the timing of each other’s hand and arm gestures. |
 | [Human Printer](trends/human-printer.md) | A giant printer draws a person through its rollers. A bystander holds up a flat, life-size copy for the crowd. |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | A pet pleads for a burger at the counter and reappears on the other side wearing a cashier’s cap. |
+| [Ice Cat 2027](trends/ice-cat-2027.md) | A cat throws the ice 6 toward the camera, waits at a hole in the frozen lake and fishes out a 7 to complete 2027. |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | The Who’s Your Bias chorus moves from a chin gesture to high kicks and hands framing the face. |
 | [INMU KING dance](trends/inmu-king-dance.md) | The dancer bounces with hands behind the head and brings both thumbs toward the chest. |
 | [JD Habibi dance](trends/jd-habibi-dance.md) | A solo dancer smiles on a flower path. In the street duet, two dancers lift their knees together. |

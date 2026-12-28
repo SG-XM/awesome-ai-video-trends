@@ -29,4 +29,9 @@ The captions link these posts to the theme. The template supplies the choreograp
 - **2026-12-26T10:39:13Z** · [@mammothchud on TikTok](https://www.tiktok.com/@mammothchud/video/7719319753566833934) showed **7,900,000 views** and **1,700,000 likes**.
 - **2026-12-26T10:39:14Z** · [@thebrainloot on TikTok](https://www.tiktok.com/@thebrainloot/video/7721778064757132574) showed **772,500 views** and **108,800 likes**.
 
+## Direct readings on 28 December 2026
+
+- **2026-12-28T10:36:49Z** · [@mammothchud on TikTok](https://www.tiktok.com/@mammothchud/video/7719319753566833934) showed **8,400,000 views** and **1,800,000 likes**.
+- **2026-12-28T10:36:51Z** · [@thebrainloot on TikTok](https://www.tiktok.com/@thebrainloot/video/7721778064757132574) showed **817,600 views** and **115,100 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)
