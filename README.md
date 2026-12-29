@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 99 format notes](#format-index)
+[Browse all 104 format notes](#format-index)
+
+**29 December 2026 · Leave room for a third face.** In [Meet Your Clones](trends/meet-your-clones.md), two doubles stop to stare. Try bringing the third through the gap between them. We added five formats and [31 repeat readings](data/observations.csv). One post had unchanged counts and two had no verifiable counters.
 
 **28 December 2026 · When do we see the 7?** [Ice Cat 2027](trends/ice-cat-2027.md) keeps it underwater until the reveal. [Entering 2027 Pet](trends/entering-2027-pet.md) shows it on the climber’s back from the start. [Post history](data/observations.csv) adds three first readings and 28 repeat readings. Three tracked posts had no verifiable new counts.
 
@@ -149,7 +151,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 99 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 104 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -176,6 +178,7 @@ Browse 99 formats by name. Each note links to its evidence and suggests one chan
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | Under ski lights the dancer flutters both hands beside the head, kicks low and turns halfway around. |
 | [Dancing Barbie (Barbie Dance)](trends/dancing-barbie.md) | A doll in pink struts away from the camera, then breaks into a hip-swinging dance between office desks as other dolls cheer. |
 | [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | A singer takes the lead on a stadium stage for Grupo Límite’s Hasta Mañana. Behind the singer, a musician in a cowboy hat plays accordion. |
+| [Dinner Table Toast Dance](trends/dinner-table-toast-dance.md) | A dinner guest raises a glass and blows a kiss. The other diners break into applause. |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | A tight selfie frames two faces and a red rose. The pair step back to reveal a hotel corridor and dance down it. The partner also goes by Dante Moretti. |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | Friends lean over a phone on the floor and take turns dancing into the upward-facing lens. |
 | [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | A warning about the weight on a slate roof prompts an indignant reply. In the Dog on a Roof version, a dog at the edge of the roof mouths the retort to camera. |
@@ -216,11 +219,13 @@ Browse 99 formats by name. Each note links to its evidence and suggests one chan
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | A dancer in a floral dress and boots twists a raised knee and drops into a squat on porch steps in one take. |
 | [Love Actually Dance](trends/love-actually-dance.md) | In the Hugh Grant Dance, a soloist dances downstairs, crosses a teal hallway and enters a room with red chairs before pointing at the camera. |
 | [Mambo Lupita dance](trends/mambo-lupita.md) | Both tools let a pet take the place of a dancing bear. AI Trend Club describes crossing steps and a turn. DoTheTrend also offers a version that keeps the setting of the input photo. |
+| [Meet Your Clones](trends/meet-your-clones.md) | A walker meets a double on a garden path. While the two stare at each other, a third copy walks in. |
 | [Milkshake dance](trends/milkshake-dance.md) | Arm pumps and hip sways lead into a sharp hair flip and a point toward the viewer. |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | A line of dancers moves from quick claps to a raised arm, a hair flip and a low squat. |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | The subject walks across a floor covered in bills and poses with a phone at a large mirror. |
 | [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | A walker takes careful steps along a muddy bank, slips into the pond and stands up dripping wet to stare at the camera. |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | A pet in foam dart gear slides down a dirt bank to stop a hiker. The pet announces that the park is closed for a tournament. |
+| [Nervous Dog Meme](trends/nervous-dog-meme.md) | A pet in a dark red shirt holds its paws together and looks around nervously. |
 | [New Year Same Me](trends/new-year-same-me.md) | At midnight a cat drags its duvet from the 2026 side of a sofa to the 2027 side and settles back into the same pose with its phone. |
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
@@ -235,6 +240,7 @@ Browse 99 formats by name. Each note links to its evidence and suggests one chan
 | [Santa Gift](trends/santa-gift.md) | A car becomes a rooftop present. A crane lowers it onto a chimney, with a helicopter option for the delivery. |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | A pet spins in glowing glasses, sheds an oversized Santa hat and leaves with two parrots. |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | Three subway dancers share a row for claps, kicks and shoulder shakes. |
+| [Sidewalk Drop-In](trends/sidewalk-drop-in.md) | Boots land on a sidewalk. The camera tilts up as the walker approaches, brushes back their hair and peers over sunglasses. |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | A pet stands upright and sings Happy Birthday while holding a cake with lit candles. |
 | [Sini Dekat Aku](trends/sini-dekat-aku.md) | In the Sayangku Cintaku Manisku duet, two people sit arm in arm at a restaurant. One mouths endearments and puckers up while the other stares straight into the camera. |
 | [Sled Crash](trends/sled-crash.md) | A rider shoots off a snowy ledge on a sled and lands in a pine. |
@@ -252,3 +258,4 @@ Browse 99 formats by name. Each note links to its evidence and suggests one chan
 | [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | The Pass the Dutchie routine puts a trio stepping out in a living room or a pair on a theatre stage. |
 | [Touch My Body dance](trends/touch-my-body-dance.md) | Five dancers form a line across a flooded rooftop, with each footfall visible in the water. |
 | [Toy Car to Real Car](trends/toy-car-to-real-car.md) | A toy car sits on a train windowsill. Its taillights come on in a tunnel, the window slides away and the car grows to full size as it drives into the night. |
+| [Truck Spin](trends/truck-spin.md) | A driverless truck spins in place under a tree while the surroundings stay still. |

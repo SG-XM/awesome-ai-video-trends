@@ -32,4 +32,10 @@ The public count before pressing Like was one lower than the previous reading.
 
 - **2026-12-26T10:39:09Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,103 views** and **1,903 likes**.
 
+## Direct readings on 29 December 2026
+
+The displayed like count fell from 1,903 on 26 December to 1,902.
+
+- **2026-12-29T10:38:49Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,232 views** and **1,902 likes**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

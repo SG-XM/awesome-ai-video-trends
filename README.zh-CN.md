@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 99 条梗档案](#梗索引)
+[浏览全部 104 条梗档案](#梗索引)
+
+**2026 年 12 月 29 日查阅｜给第三张脸留个位置。** [小径遇分身](trends/meet-your-clones.md)里，两人停步对视。试着让第三张脸从两人之间的空隙里出现。 本次新增 5 种玩法，[单帖记录](data/observations.csv)新增 31 条复采读数。另有 1 帖读数未变，2 帖未能核实。
 
 **2026 年 12 月 28 日查阅｜什么时候让观众看见 7？** [冰湖猫换数字](trends/ice-cat-2027.md)把 7 藏在水下，等猫捞起来才揭晓。[背着 7 登雪山](trends/entering-2027-pet.md)则从开场就让观众看见猫背上的 7。[单帖记录](data/observations.csv)新增 3 条首次读数，复采 28 条旧帖，另有 3 条旧帖未能核实新读数。
 
@@ -57,7 +59,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 99 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 104 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -84,6 +86,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [CORTIS REDRED dance](trends/cortis-redred-dance.md) | 夜间雪场摆手低踢半转身 |
 | [Dancing Barbie (Barbie Dance)](trends/dancing-barbie.md) | 粉衣玩偶背对镜头走进办公室，在同伴欢呼中扭胯起舞 |
 | [Déjame Sobre Los Labios](trends/dejame-sobre-los-labios.md) | 体育场舞台上，主唱手持话筒演唱《Hasta Mañana》，身后戴牛仔帽的乐手拉着手风琴 |
+| [Dinner Table Toast Dance](trends/dinner-table-toast-dance.md) | 席间一人举杯送出飞吻，同桌的人随即鼓掌。 |
 | [Don Moretti Dance](trends/don-moretti-dance.md) | 双人自拍露出红玫瑰，两人后退，在酒店走廊起舞 |
 | [Don’t Drop That Thun Thun dance](trends/dont-drop-that-thun-thun-dance.md) | 围着地面手机轮流即兴舞 |
 | [Don’t Put Too Much Weight on It](trends/dont-put-too-much-weight-on-it.md) | 画外音提醒屋顶别承重太多，站在石板屋顶边缘的狗对着镜头回嘴 |
@@ -124,11 +127,13 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | 碎花裙门廊独舞 |
 | [Love Actually Dance](trends/love-actually-dance.md) | 独舞者走下楼梯，穿过走廊和红椅房间，最后指向镜头 |
 | [Mambo Lupita dance](trends/mambo-lupita.md) | 宠物接替小熊跳交叉步转身 |
+| [Meet Your Clones](trends/meet-your-clones.md) | 花园小径上，两张相同的脸面面相觑，第三个分身又走了进来。 |
 | [Milkshake dance](trends/milkshake-dance.md) | 摆胯甩发转身指镜头 |
 | [Miss Mary Mack dance](trends/miss-mary-mack-dance.md) | 集体快拍手后下蹲 |
 | [Money Flex Mirror Selfie](trends/money-flex-mirror-selfie.md) | 走过钞票地毯对镜自拍 |
 | [Muddy Pond Fall (Falling Into a Pond)](trends/muddy-pond-fall.md) | 沿泥岸小心挪步却滑进池塘，浑身湿透地站起来盯着镜头。 |
 | [Nerf Championship Fall 2026 League](trends/nerf-championship.md) | 宠物穿着泡沫弹装备滑下土坡，拦住徒步者宣布公园因比赛封闭 |
+| [Nervous Dog Meme](trends/nervous-dog-meme.md) | 穿暗红上衣的宠物把两只前爪合在一起，紧张地左右张望。 |
 | [New Year Same Me](trends/new-year-same-me.md) | 跨年倒数结束，猫拖着被子从沙发的 2026 那边爬到 2027 这边，换回原来的姿势继续看手机。 |
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
@@ -143,6 +148,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Santa Gift](trends/santa-gift.md) | 吊车把汽车礼物送上烟囱 |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | 宠物甩帽后和鹦鹉离场 |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | 地铁三人拍手踢腿抖肩 |
+| [Sidewalk Drop-In](trends/sidewalk-drop-in.md) | 靴子落在人行道上，镜头上摇，来人边走边拨头发，越过墨镜上沿看向镜头。 |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | 宠物捧蛋糕唱生日歌 |
 | [Sini Dekat Aku](trends/sini-dekat-aku.md) | 餐桌旁两人挽着手，一人对嘴说情话、嘟嘴索吻，另一人面无表情看镜头 |
 | [Sled Crash](trends/sled-crash.md) | 雪橇飞出坡道撞树 |
@@ -160,3 +166,4 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [This Generation Rules the Nation](trends/this-generation-rules-the-nation-dance.md) | 客厅三人踏步或舞台双人舞 |
 | [Touch My Body dance](trends/touch-my-body-dance.md) | 积水屋顶五人齐舞 |
 | [Toy Car to Real Car](trends/toy-car-to-real-car.md) | 列车入隧道，窗台上的玩具车亮起尾灯，变成真车驶入夜色 |
+| [Truck Spin](trends/truck-spin.md) | 无人驾驶的卡车在树下原地旋转，周围景物纹丝不动。 |

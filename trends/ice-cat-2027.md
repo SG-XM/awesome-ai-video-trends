@@ -19,4 +19,8 @@ Reviewed 2026-12-28. The template text describes the sequence. We checked the co
 - **2026-12-28T10:36:54Z** · [@lyusikthecat on TikTok](https://www.tiktok.com/@lyusikthecat/video/7717420204065557773) showed **400,200 views** and **14,100 likes**.
 - **2026-12-28T10:36:54Z** · [@meowclub87 on TikTok](https://www.tiktok.com/@meowclub87/video/7720768370064231694) showed **31 views** and **1 like**.
 
+## Direct readings on 29 December 2026
+
+- **2026-12-29T10:38:32Z** · [@lyusikthecat on TikTok](https://www.tiktok.com/@lyusikthecat/video/7717420204065557773) showed **400,400 views** and **14,100 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)
