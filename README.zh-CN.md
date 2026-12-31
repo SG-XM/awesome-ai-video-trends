@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 104 条梗档案](#梗索引)
+[浏览全部 108 条梗档案](#梗索引)
+
+**2026 年 12 月 31 日查阅｜盯住灯泡。** [电工上班第一天](trends/first-day-as-an-electrician.md)里，按下开关后亮起来的是电工自己。试试让没亮的灯泡映出电工身上的光。今天新增 4 种玩法，没有新增[单帖读数](data/observations.csv)。
 
 **2026 年 12 月 29 日查阅｜给第三张脸留个位置。** [小径遇分身](trends/meet-your-clones.md)里，两人停步对视。试着让第三张脸从两人之间的空隙里出现。 本次新增 5 种玩法，[单帖记录](data/observations.csv)新增 31 条复采读数。另有 1 帖读数未变，2 帖未能核实。
 
@@ -59,7 +61,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 104 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 108 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -67,6 +69,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [2027 Fire](trends/2027-fire.md) | 打火机特写拉远，露出坐在跑车引擎盖上的人。打火机一抛，身后的巨型 2027 燃起大火。 |
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | 对镜头劝朋友新年保持单身、努力赚钱，理理头发就走 |
 | [2027 Lake Transition](trends/2027-lake.md) | 主角在湖面的石雕 2026 上跳到数字碎裂下沉，水下升起金色的 2027，把人托出水面。 |
+| [2067 New Year (20267 Meme)](trends/2067-new-year.md) | 开头的 202 悬在空中，主角双手交替掂量 6 和 7，最后弹走 6，留下 2027。 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | 两人坐着摆造型，一人反复摆错腿，搭档直接上手纠正 |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | 买家说有五万现金、信用分八百，一名经纪人立刻关上车门挡住同伴，笑着带买家去看房。 |
@@ -97,6 +100,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Filoso](trends/filoso.md) | 举杯领唱，身后手机环绕 |
 | [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | 夜里空街上鞭炮炸响，烟雾散开，原地多了一辆亮着大灯的车。 |
 | [First Day as an Assassin](trends/first-day-as-an-assassin.md) | 新手刺客用手指搅了下毒饮料，顺口舔了舔手指，愣了一下就跑出画面。 |
+| [First Day as an Electrician](trends/first-day-as-an-electrician.md) | 新手修好灯，按下墙上的开关。一个版本里窗外瞬间天亮，另一个版本里电工自己亮了起来。 |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | 小圣诞老人从雪中落下，脸贴屏幕送祝福，随后咯咯笑 |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | 床上吃炸鸡，刚咬一口就喊烫，手臂猛地扬起 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
@@ -111,6 +115,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Home Alone Whoopty Dance](trends/home-alone-whoopty-dance.md) | 夜间加油站里男孩和两名窃贼排成一列齐舞，含 Hit the Quan 版 |
 | [Hotel Lobby](trends/hotel-lobby.md) | 左右两人同步手势 |
 | [Human Printer](trends/human-printer.md) | 人被巨型打印机卷入，旁人举起等身纸像 |
+| [Hungry Cat at 5 AM](trends/hungry-cat-5am.md) | 清晨五点，猫盯着熟睡的主人催饭，接着挠墙、躲到角落哭、放声叫。五点十分，它拎着棒球棍回来了。 |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | 宠物从点餐客变成收银员 |
 | [Ice Cat 2027](trends/ice-cat-2027.md) | 猫把冰雕 6 朝镜头扔来，趴在冰洞边等了一会儿，捞出一个 7，拼成 2027。 |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | 托腮后侧踢再框脸 |
@@ -138,6 +143,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [No Scrubs](trends/no-scrubs.md) | 水钻牛仔三人副歌舞 |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | 桌上舞者化成烟尘与闪光 |
 | [One Man Army](trends/one-man-army.md) | 独自回身微笑面对骑兵 |
+| [Osimhen Sara Dinner (Gabriel Sara Yemek)](trends/osimhen-sara-yemek.md) | 一人先用手抓饭，再俯身把嘴贴到盘子上吃，抬头冲镜头笑。旁边的朋友照吃不误。 |
 | [Partition (45 Minutes)](trends/partition-45-minutes.md) | 便装跑进酒店房间，踩着四十五分钟的唱词换盛装走出 |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |

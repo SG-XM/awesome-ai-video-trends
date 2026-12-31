@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 104 format notes](#format-index)
+[Browse all 108 format notes](#format-index)
+
+**31 December 2026 · Watch the bulb.** In [First Day as an Electrician](trends/first-day-as-an-electrician.md), the switch lights up the electrician. Try showing the glow in the glass of the dark bulb. We added four formats and no new [post readings](data/observations.csv).
 
 **29 December 2026 · Leave room for a third face.** In [Meet Your Clones](trends/meet-your-clones.md), two doubles stop to stare. Try bringing the third through the gap between them. We added five formats and [31 repeat readings](data/observations.csv). One post had unchanged counts and two had no verifiable counters.
 
@@ -151,7 +153,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 104 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 108 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -159,6 +161,7 @@ Browse 104 formats by name. Each note links to its evidence and suggests one cha
 | [2027 Fire](trends/2027-fire.md) | A close-up of a lighter widens to show someone sitting on a sports car. They toss the lighter and the giant 2027 behind them bursts into flames. |
 | [2027 Is Coming Buddy (Stay Single and Get Rich)](trends/2027-is-coming-buddy.md) | A speaker faces the camera, advises a friend to stay single and get rich in 2027, smooths their hair and walks away. |
 | [2027 Lake Transition](trends/2027-lake.md) | A jumper cracks the stone digits of 2026 underfoot. They sink into the lake and a golden 2027 rises from below to lift the jumper out. |
+| [2067 New Year (20267 Meme)](trends/2067-new-year.md) | A performer balances a floating 6 and 7 on upturned palms after the digits 202. They flick the 6 away, leaving 2027. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | Two friends sit for a fashion pose. One keeps getting the leg angle wrong until the other pushes the legs into position. |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | A buyer mentions $50,000 in cash and an 800 credit score. One agent shuts the car door on the other and leads the buyer toward the house. |
@@ -189,6 +192,7 @@ Browse 104 formats by name. Each note links to its evidence and suggests one cha
 | [Filoso](trends/filoso.md) | A singer holds a cup at the front of a party crowd surrounded by raised phones. |
 | [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | A firecracker bursts on an empty street at night. As the smoke clears, a parked car comes into view with its headlights on. |
 | [First Day as an Assassin](trends/first-day-as-an-assassin.md) | A rookie assassin stirs a poisoned drink with a finger, absentmindedly licks it, freezes and runs out of frame. |
+| [First Day as an Electrician](trends/first-day-as-an-electrician.md) | After fixing a lamp, a rookie flips the wall switch. Daylight floods the window in one version. In another, the electrician starts to glow. |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | In Baby Santa Falls on the Screen, a tiny Santa drops through the snow and lands face first against the screen. A Christmas greeting gives way to giggles. |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | In Fresh Piece of Chicken, a diner reclines in bed behind a bubbling fryer. One bite of a wing prompts a cry of “Hot!” and an arm shoots up. |
 | [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
@@ -203,6 +207,7 @@ Browse 104 formats by name. Each note links to its evidence and suggests one cha
 | [Home Alone Whoopty Dance](trends/home-alone-whoopty-dance.md) | At a gas station after dark, a boy in red and two burglars line up by a van and dance together. Hit the Quan is another version of the trio routine. |
 | [Hotel Lobby](trends/hotel-lobby.md) | Two performers share a wide frame and mirror the timing of each other’s hand and arm gestures. |
 | [Human Printer](trends/human-printer.md) | A giant printer draws a person through its rollers. A bystander holds up a flat, life-size copy for the crowd. |
+| [Hungry Cat at 5 AM](trends/hungry-cat-5am.md) | At 5:00 a cat stares at its sleeping owner and demands breakfast. It scratches the wall, cries in a corner and yells. At 5:10 it returns with a baseball bat. |
 | [I Want a Hamburger](trends/i-want-a-hamburger-pet.md) | A pet pleads for a burger at the counter and reappears on the other side wearing a cashier’s cap. |
 | [Ice Cat 2027](trends/ice-cat-2027.md) | A cat throws the ice 6 toward the camera, waits at a hole in the frozen lake and fishes out a 7 to complete 2027. |
 | [ILLIT It’s Me](trends/illit-its-me-ai-dance.md) | The Who’s Your Bias chorus moves from a chin gesture to high kicks and hands framing the face. |
@@ -230,6 +235,7 @@ Browse 104 formats by name. Each note links to its evidence and suggests one cha
 | [No Scrubs](trends/no-scrubs.md) | A lead and two supporting dancers in rhinestone denim perform the chorus in a boxy frame. |
 | [One Day I Will Be Just a Memory](trends/one-day-i-will-be-just-a-memory.md) | A tabletop dancer dissolves into dark smoke and glowing specks before a white flash. |
 | [One Man Army](trends/one-man-army.md) | A lone figure turns and smiles as a cavalry charge fills the background. |
+| [Osimhen Sara Dinner (Gabriel Sara Yemek)](trends/osimhen-sara-yemek.md) | A diner scoops up rice by hand, then leans down to eat straight off the plate and grins at the camera. A friend keeps eating. |
 | [Partition (45 Minutes)](trends/partition-45-minutes.md) | A runner in casual clothes ducks into a hotel room and steps back into the hallway in evening wear on the 45-minute cue. |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
