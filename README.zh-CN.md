@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 108 条梗档案](#梗索引)
+[浏览全部 112 条梗档案](#梗索引)
+
+**2027 年 1 月 1 日查阅｜看袋口。** [小猫福袋跨年](trends/kitten-new-year-bag.md)里，第二只小猫带来了新年。试试让一只耳朵先露出来，再亮出金色数字。今天新增 4 种玩法，[单帖记录](data/observations.csv)新增 4 条首采、32 条复采。另有 2 条旧帖未能核实新读数。
 
 **2026 年 12 月 31 日查阅｜盯住灯泡。** [电工上班第一天](trends/first-day-as-an-electrician.md)里，按下开关后亮起来的是电工自己。试试让没亮的灯泡映出电工身上的光。今天新增 4 种玩法，没有新增[单帖读数](data/observations.csv)。
 
@@ -61,7 +63,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 108 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 112 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -71,6 +73,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [2027 Lake Transition](trends/2027-lake.md) | 主角在湖面的石雕 2026 上跳到数字碎裂下沉，水下升起金色的 2027，把人托出水面。 |
 | [2067 New Year (20267 Meme)](trends/2067-new-year.md) | 开头的 202 悬在空中，主角双手交替掂量 6 和 7，最后弹走 6，留下 2027。 |
 | [365 Elevator](trends/365-elevator.md) | 电梯内一人等待一人走入 |
+| [Anime Street Race](trends/anime-street-race.md) | 照片里的人化身动画赛车手，驾驶白车加速，在满月下飞越吊桥的缺口。 |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | 两人坐着摆造型，一人反复摆错腿，搭档直接上手纠正 |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | 买家说有五万现金、信用分八百，一名经纪人立刻关上车门挡住同伴，笑着带买家去看房。 |
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
@@ -101,6 +104,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | 夜里空街上鞭炮炸响，烟雾散开，原地多了一辆亮着大灯的车。 |
 | [First Day as an Assassin](trends/first-day-as-an-assassin.md) | 新手刺客用手指搅了下毒饮料，顺口舔了舔手指，愣了一下就跑出画面。 |
 | [First Day as an Electrician](trends/first-day-as-an-electrician.md) | 新手修好灯，按下墙上的开关。一个版本里窗外瞬间天亮，另一个版本里电工自己亮了起来。 |
+| [First of the Month (Dancing Cows)](trends/first-of-the-month.md) | 牧场自拍时喊一声，身后的牛群就用后腿站起来，跟着拍摄者跳舞。 |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | 小圣诞老人从雪中落下，脸贴屏幕送祝福，随后咯咯笑 |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | 床上吃炸鸡，刚咬一口就喊烫，手臂猛地扬起 |
 | [Gee dance](trends/gee-dance.md) | 双人指脸颊再拍手 |
@@ -127,6 +131,8 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | 科目三舞者双脚几乎不挪，屈膝左右摇摆，扭胯甩腕，双臂向外摆开 |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | 厨房并肩舞，托腮拍胸再举手 |
+| [Kitten New Year Bag](trends/kitten-new-year-bag.md) | 小猫从星星袋里掏出银色的 2026 扔掉，另一只小猫举着金色的 2027 跳出来，两只一起挥爪。 |
+| [Kitten Photocopier](trends/kitten-photocopier.md) | 猫按下复印键，绿光扫过玻璃上的小猫。纸盒弹开，五只小猫齐声叫。 |
 | [Lalala Pipipi](trends/lalala-pipipi.md) | 男孩转头，草地上的动漫歌手仰头闭眼唱歌，朋友的拳头进入特写 |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | 戴圣诞帽的舞者交叉双臂后向前弓步，指向太阳穴，举手后侧倾 |
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | 碎花裙门廊独舞 |

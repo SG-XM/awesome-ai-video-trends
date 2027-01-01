@@ -29,4 +29,9 @@ MakeViral links the Staffy version by @tysonthestaffy_ and the elf toy version b
 - **2026-12-29T10:38:31Z** · [@tysonthestaffy_ on TikTok](https://www.tiktok.com/@tysonthestaffy_/video/7719931822083198230) showed **2,100,000 views** and **190,800 likes**.
 - **2026-12-29T10:38:33Z** · [@johnnywg6 on TikTok](https://www.tiktok.com/@johnnywg6/video/7719480232369065238) showed **1,400,000 views** and **66,100 likes**.
 
+## Direct readings on 1 January 2027
+
+- **2027-01-01T10:34:16Z** · [@tysonthestaffy_ on TikTok](https://www.tiktok.com/@tysonthestaffy_/video/7719931822083198230) showed **2,100,000 views** and **191,400 likes**.
+- **2027-01-01T10:34:17Z** · [@johnnywg6 on TikTok](https://www.tiktok.com/@johnnywg6/video/7719480232369065238) showed **1,400,000 views** and **66,400 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

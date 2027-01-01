@@ -8,7 +8,7 @@ Cut from the living-room rug to a stage mark under the same foot.
 
 ## Public template evidence
 
-[EveryAITrend](https://everyaitrend.com/trends/this-generation-rules-the-nation-dance-ai) · [MakeViral](https://www.makeviral.ai/templates/this-generation-rules-the-nation-dance-ai)
+[EveryAITrend](https://everyaitrend.com/trends/this-generation-rules-the-nation-dance-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_video_trends) · [MakeViral](https://www.makeviral.ai/templates/this-generation-rules-the-nation-dance-ai)
 
 Reviewed 2026-12-16. This describes the advertised routine. The review establishes no release date, origin, breakout or audience count.
 

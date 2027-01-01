@@ -30,4 +30,10 @@ MakeViral links to three posts below. The @osmanbugra0 caption names the excuse 
 - **2026-12-29T10:38:32Z** · [@osmanbugra0 on TikTok](https://www.tiktok.com/@osmanbugra0/video/7718098665365163271) showed **113,400 views** and **1,563 likes**.
 - **2026-12-29T10:38:32Z** · [@baysade4357 on TikTok](https://www.tiktok.com/@baysade4357/video/7142769915211025665) showed **1,200,000 views** and **35,500 likes**.
 
+## Direct readings on 1 January 2027
+
+- **2027-01-01T10:34:15Z** · [@osmanbugra0 on TikTok](https://www.tiktok.com/@osmanbugra0/video/7718098665365163271) showed **116,500 views** and **1,607 likes**.
+- **2027-01-01T10:34:16Z** · [@ibrahimsavun on TikTok](https://www.tiktok.com/@ibrahimsavun/video/7723284680904051989) showed **5,617 views** and **43 likes**.
+- **2027-01-01T10:34:16Z** · [@baysade4357 on TikTok](https://www.tiktok.com/@baysade4357/video/7142769915211025665) showed **1,200,000 views** and **36,100 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

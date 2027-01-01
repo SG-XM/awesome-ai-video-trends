@@ -8,7 +8,7 @@ Start on the reflections and tilt up as the line moves.
 
 ## Public template evidence
 
-[EveryAITrend](https://everyaitrend.com/trends/touch-my-body-dance-ai) · [MakeViral](https://www.makeviral.ai/templates/touch-my-body-ai-dance)
+[EveryAITrend](https://everyaitrend.com/trends/touch-my-body-dance-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_video_trends) · [MakeViral](https://www.makeviral.ai/templates/touch-my-body-ai-dance)
 
 Reviewed 2026-12-16. This describes the advertised routine. The review establishes no release date, origin, breakout or audience count.
 

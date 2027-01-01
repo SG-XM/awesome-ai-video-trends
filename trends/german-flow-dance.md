@@ -35,4 +35,9 @@ The captions mention C skips or German Flow. All three uploads list the same tra
 - **2026-12-29T10:38:30Z** · [@wakeupluke_ on TikTok](https://www.tiktok.com/@wakeupluke_/video/7721452489467333901) showed **3,900,000 views** and **447,400 likes**.
 - **2026-12-29T10:38:31Z** · [@thereallightskinmonte on TikTok](https://www.tiktok.com/@thereallightskinmonte/video/7722605940096175373) showed **1,200,000 views** and **187,700 likes**.
 
+## Direct readings on 1 January 2027
+
+- **2027-01-01T10:34:14Z** · [@wakeupluke_ on TikTok](https://www.tiktok.com/@wakeupluke_/video/7721452489467333901) showed **4,500,000 views** and **483,200 likes**.
+- **2027-01-01T10:34:16Z** · [@thereallightskinmonte on TikTok](https://www.tiktok.com/@thereallightskinmonte/video/7722605940096175373) showed **1,600,000 views** and **237,500 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

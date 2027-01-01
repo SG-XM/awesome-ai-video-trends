@@ -8,7 +8,7 @@ Replace the screen glow with a night-light as the phone leaves.
 
 ## Public template evidence
 
-[EveryAITrend](https://everyaitrend.com/trends/robot-steals-your-phone-ai) · [MakeViral](https://www.makeviral.ai/templates/robot-steals-your-phone-ai-trend)
+[EveryAITrend](https://everyaitrend.com/trends/robot-steals-your-phone-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_video_trends) · [MakeViral](https://www.makeviral.ai/templates/robot-steals-your-phone-ai-trend)
 
 Reviewed 2026-12-16. This describes the advertised routine. The review establishes no release date, origin, breakout or audience count.
 

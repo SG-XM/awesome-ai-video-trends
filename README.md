@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 108 format notes](#format-index)
+[Browse all 112 format notes](#format-index)
+
+**1 January 2027 · Watch the rim of the bag.** In [Kitten New Year Bag](trends/kitten-new-year-bag.md), a second kitten brings the new year. Try showing one ear before the gold digits appear. We added four formats and [four first readings and 32 repeat readings](data/observations.csv). Two tracked posts had no verifiable new counts.
 
 **31 December 2026 · Watch the bulb.** In [First Day as an Electrician](trends/first-day-as-an-electrician.md), the switch lights up the electrician. Try showing the glow in the glass of the dark bulb. We added four formats and no new [post readings](data/observations.csv).
 
@@ -153,7 +155,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 108 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 112 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -163,6 +165,7 @@ Browse 108 formats by name. Each note links to its evidence and suggests one cha
 | [2027 Lake Transition](trends/2027-lake.md) | A jumper cracks the stone digits of 2026 underfoot. They sink into the lake and a golden 2027 rises from below to lift the jumper out. |
 | [2067 New Year (20267 Meme)](trends/2067-new-year.md) | A performer balances a floating 6 and 7 on upturned palms after the digits 202. They flick the 6 away, leaving 2027. |
 | [365 Elevator](trends/365-elevator.md) | One performer waits in a steel lift and a second walks in to the track 365. |
+| [Anime Street Race](trends/anime-street-race.md) | A portrait becomes the anime driver of a white car. The driver hits boost and clears a gap in a raised bridge under the full moon. |
 | [Archive Fashion Pose (Archive Diva)](trends/archive-fashion-pose.md) | Two friends sit for a fashion pose. One keeps getting the leg angle wrong until the other pushes the legs into position. |
 | [Are You Real Estate Agents? (Don’t Worry About Him)](trends/are-you-real-estate-agents.md) | A buyer mentions $50,000 in cash and an 800 credit score. One agent shuts the car door on the other and leads the buyer toward the house. |
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
@@ -193,6 +196,7 @@ Browse 108 formats by name. Each note links to its evidence and suggests one cha
 | [Firecracker Car (Your Car Out of the Smoke)](trends/firecracker-car.md) | A firecracker bursts on an empty street at night. As the smoke clears, a parked car comes into view with its headlights on. |
 | [First Day as an Assassin](trends/first-day-as-an-assassin.md) | A rookie assassin stirs a poisoned drink with a finger, absentmindedly licks it, freezes and runs out of frame. |
 | [First Day as an Electrician](trends/first-day-as-an-electrician.md) | After fixing a lamp, a rookie flips the wall switch. Daylight floods the window in one version. In another, the electrician starts to glow. |
+| [First of the Month (Dancing Cows)](trends/first-of-the-month.md) | A field selfie starts with cows on all fours. At a shout, the herd stands on hind legs and dances along with the person filming. |
 | [Flying Santa Baby](trends/flying-santa-baby.md) | In Baby Santa Falls on the Screen, a tiny Santa drops through the snow and lands face first against the screen. A Christmas greeting gives way to giggles. |
 | [Fried Chicken in Bed](trends/fried-chicken-in-bed.md) | In Fresh Piece of Chicken, a diner reclines in bed behind a bubbling fryer. One bite of a wing prompts a cry of “Hot!” and an arm shoots up. |
 | [Gee dance](trends/gee-dance.md) | Two dancers perform the Girls’ Generation chorus side by side, pointing at their cheeks before a clap. |
@@ -219,6 +223,8 @@ Browse 108 formats by name. Each note links to its evidence and suggests one cha
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | A nighttime pizza handoff turns into a tipping sketch, with a second hundred-dollar bill as the reveal. |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | In Kemusan (科目三), the feet barely travel. The dancer rocks bent knees from side to side, twists at the hips and flicks the wrists as the arms swing out. |
 | [La Mansión VIP (Queremos Contenido)](trends/queremos-contenido.md) | The kitchen dance also called El Trend del Rod pairs a chin touch and chest pat with rolling forearms and a final overhead pose. |
+| [Kitten New Year Bag](trends/kitten-new-year-bag.md) | A kitten pulls silver 2026 digits from a starry bag and tosses them aside. A second kitten pops out holding a gold 2027 and the pair wave together. |
+| [Kitten Photocopier](trends/kitten-photocopier.md) | A cat taps the copy button. Green light sweeps beneath a kitten on the glass. The drawer opens to reveal five meowing kittens. |
 | [Lalala Pipipi](trends/lalala-pipipi.md) | A boy turns his head. On a sunny lawn, an anime singer tips their face up, squeezes their eyes shut and sings. A friend’s fist enters the close-up. |
 | [Last Christmas Dance](trends/last-christmas-dance.md) | A dancer in a Santa hat uncrosses their arms, lunges toward the lens and points to their temple. Both hands go up before a final lean. |
 | [Little House on the Prairie dance](trends/little-house-on-the-prairie-ai-dance.md) | A dancer in a floral dress and boots twists a raised knee and drops into a squat on porch steps in one take. |

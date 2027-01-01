@@ -44,4 +44,9 @@ Each count covers one upload.
 - **2026-12-29T10:38:27Z** · [@crystel_dolly on TikTok](https://www.tiktok.com/@crystel_dolly/video/7719878942232071431) showed **2,200,000 views** and **121,300 likes**.
 - **2026-12-29T10:38:27Z** · [@may_linville05 on TikTok](https://www.tiktok.com/@may_linville05/video/7719896392105381126) showed **3,200,000 views** and **144,100 likes**.
 
+## Direct readings on 1 January 2027
+
+- **2027-01-01T10:34:10Z** · [@crystel_dolly on TikTok](https://www.tiktok.com/@crystel_dolly/video/7719878942232071431) showed **2,200,000 views** and **122,500 likes**.
+- **2027-01-01T10:34:10Z** · [@may_linville05 on TikTok](https://www.tiktok.com/@may_linville05/video/7719896392105381126) showed **3,300,000 views** and **145,000 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

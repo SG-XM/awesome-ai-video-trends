@@ -44,4 +44,8 @@ Each count covers one upload.
 
 - **2026-12-29T10:38:26Z** · [@khrio on TikTok](https://www.tiktok.com/@khrio/video/7719641790114024712) showed **9,100,000 views** and **1,500,000 likes**.
 
+## Direct readings on 1 January 2027
+
+- **2027-01-01T10:34:09Z** · [@khrio on TikTok](https://www.tiktok.com/@khrio/video/7719641790114024712) showed **10,100,000 views** and **1,600,000 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

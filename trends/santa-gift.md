@@ -8,7 +8,7 @@ Open on a tiny gift tag and pull back to reveal the car.
 
 ## Public template evidence
 
-[EveryAITrend](https://everyaitrend.com/trends/santa-gift-ai) · [MakeViral](https://www.makeviral.ai/templates/santa-gift-ai-trend)
+[EveryAITrend](https://everyaitrend.com/trends/santa-gift-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_video_trends) · [MakeViral](https://www.makeviral.ai/templates/santa-gift-ai-trend)
 
 Reviewed 2026-12-16. This describes the advertised routine. The review establishes no release date, origin, breakout or audience count.
 
