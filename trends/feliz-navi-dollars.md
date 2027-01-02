@@ -48,4 +48,8 @@ Each count covers one upload.
 
 - **2027-01-01T10:34:08Z** · [@dianarantamaki on TikTok](https://www.tiktok.com/@dianarantamaki/video/7720620248478633238) showed **932,000 views** and **65,900 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:50Z** · [@dianarantamaki on TikTok](https://www.tiktok.com/@dianarantamaki/video/7720620248478633238) showed **933,800 views** and **65,900 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

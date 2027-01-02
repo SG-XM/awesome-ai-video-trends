@@ -48,4 +48,8 @@ Each count covers one upload.
 
 - **2027-01-01T10:34:08Z** · [@keturahandress on TikTok](https://www.tiktok.com/@keturahandress/video/7711212214685912334) showed **1,000,000 views** and **227,000 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:50Z** · [@keturahandress on TikTok](https://www.tiktok.com/@keturahandress/video/7711212214685912334) showed **1,100,000 views** and **229,600 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

@@ -46,4 +46,9 @@ Post 7721778064757132574 now displays @thedaphnedoodles. Earlier readings retain
 - **2027-01-01T10:34:14Z** · [@mammothchud on TikTok](https://www.tiktok.com/@mammothchud/video/7719319753566833934) showed **9,900,000 views** and **2,000,000 likes**.
 - **2027-01-01T10:34:14Z** · [@thedaphnedoodles on TikTok](https://www.tiktok.com/@thedaphnedoodles/video/7721778064757132574) showed **930,500 views** and **131,800 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:43Z** · [@mammothchud on TikTok](https://www.tiktok.com/@mammothchud/video/7719319753566833934) showed **10,200,000 views** and **2,000,000 likes**.
+- **2027-01-02T10:34:43Z** · [@thedaphnedoodles on TikTok](https://www.tiktok.com/@thedaphnedoodles/video/7721778064757132574) showed **934,900 views** and **132,500 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

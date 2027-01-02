@@ -49,4 +49,9 @@ Each count covers one upload.
 - **2027-01-01T10:34:12Z** · [@nathanlust on TikTok](https://www.tiktok.com/@nathanlust/video/7714836886883241222) showed **516,600 views** and **48,300 likes**.
 - **2027-01-01T10:34:12Z** · [@montanatucker on TikTok](https://www.tiktok.com/@montanatucker/video/7717789622293531917) showed **193,600 views** and **9,097 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:46Z** · [@nathanlust on TikTok](https://www.tiktok.com/@nathanlust/video/7714836886883241222) showed **517,800 views** and **48,400 likes**.
+- **2027-01-02T10:34:46Z** · [@montanatucker on TikTok](https://www.tiktok.com/@montanatucker/video/7717789622293531917) showed **194,100 views** and **9,111 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

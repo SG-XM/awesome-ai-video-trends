@@ -1,6 +1,8 @@
 # EveryAITrend Radar · AI 视频梗观察
 
-[浏览全部 112 条梗档案](#梗索引)
+[浏览全部 116 条梗档案](#梗索引)
+
+**2027 年 1 月 2 日查阅｜看字母表。** [宠物学认字](trends/pet-learns-to-read.md)里，小学生每认一个字母就踢一脚。试试让字母表一次比一次晃得更远。今天新增 4 种玩法，[单帖记录](data/observations.csv)新增 3 条首采、36 条复采。另有 2 条旧帖未能核实新读数。
 
 **2027 年 1 月 1 日查阅｜看袋口。** [小猫福袋跨年](trends/kitten-new-year-bag.md)里，第二只小猫带来了新年。试试让一只耳朵先露出来，再亮出金色数字。今天新增 4 种玩法，[单帖记录](data/observations.csv)新增 4 条首采、32 条复采。另有 2 条旧帖未能核实新读数。
 
@@ -63,7 +65,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 
 ## 梗索引
 
-按英文名浏览 112 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
+按英文名浏览 116 条档案，点击名称查看英文档案、公开来源和创作建议。同一玩法的角色和场景变体合并展示。[JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | 英文档案 | 玩法 |
 |---|---|
@@ -79,6 +81,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Aura Flex](trends/aura-flex.md) | 牧场与沙发间快切到微笑 |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | 同款睡衣双人舞或独舞，摆臂侧转，跟着口号抬肘 |
 | [Babydoll dance](trends/babydoll-dance.md) | 宠物双步舞配绕臂 |
+| [Baca Tantrum (Pet Learns to Read)](trends/pet-learns-to-read.md) | 背着书包的宠物面对字母表，按顺序一个个踢字母。 |
 | [Barking News](trends/barking-news.md) | 狗主播在演播室汪汪播报，切到水下又穿着潜水服出镜 |
 | [Bicep Heart](trends/bicep-heart.md) | 卷袖屈臂用手比心 |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | 大脚怪充当森林向导 |
@@ -127,6 +130,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [JD Habibi dance](trends/jd-habibi-dance.md) | 花径独舞或街头同步抬膝 |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | 宠物在圣诞树旁闭眼高歌 |
 | [Jubi Slide (Slickback)](trends/jubi-slide.md) | 舞者在球场上连续横移，双脚看起来像悬在草皮上 |
+| [Kanımız Dondu](trends/kanimiz-dondu.md) | 两人在灰色摄影棚里牵着手，一脸严肃地齐声说血都冻住了。 |
 | [Kangaroo Pouch (Get Scooped Up in the Store)](trends/kangaroo-pouch.md) | 超市里巨型袋鼠把人倒着塞进育儿袋，等双脚消失才跳走 |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | 门廊送披萨连收两次小费 |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | 科目三舞者双脚几乎不挪，屈膝左右摇摆，扭胯甩腕，双臂向外摆开 |
@@ -152,6 +156,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Osimhen Sara Dinner (Gabriel Sara Yemek)](trends/osimhen-sara-yemek.md) | 一人先用手抓饭，再俯身把嘴贴到盘子上吃，抬头冲镜头笑。旁边的朋友照吃不误。 |
 | [Partition (45 Minutes)](trends/partition-45-minutes.md) | 便装跑进酒店房间，踩着四十五分钟的唱词换盛装走出 |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | 兔子舞横摆手臂再斜举 |
+| [Pet Lighting Fireworks (Pet Happy New Year)](trends/pet-lighting-fireworks.md) | 宠物点燃烟花，举起爪子，新年祝福铺满夜空。 |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | 宠物讨肉被拒后砸手机 |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | 鱼眼镜头推进，镜像分屏切到车轮，烧胎白烟收尾 |
 | [Randy Dance](trends/randy-dance.md) | 舞者在酒吧里蹦跳、腾空劈叉，再一蹦一跳出门，循环重来 |
@@ -159,6 +164,7 @@ EveryAITrend 维护本项目。模板链接保留 GitHub 推广参数，研究�
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | 睡前机器人收手机戴眼罩 |
 | [Santa Gift](trends/santa-gift.md) | 吊车把汽车礼物送上烟囱 |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | 宠物甩帽后和鹦鹉离场 |
+| [Self-Driving Car (Who Is Driving This Car?)](trends/self-driving-car.md) | 夜间乘车的两名乘客突然一起惊呼，问究竟是谁在开车。 |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | 地铁三人拍手踢腿抖肩 |
 | [Sidewalk Drop-In](trends/sidewalk-drop-in.md) | 靴子落在人行道上，镜头上摇，来人边走边拨头发，越过墨镜上沿看向镜头。 |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | 宠物捧蛋糕唱生日歌 |

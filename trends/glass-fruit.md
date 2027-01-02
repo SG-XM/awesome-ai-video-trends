@@ -42,4 +42,8 @@ The displayed like count fell from 1,903 on 26 December to 1,902.
 
 - **2027-01-01T10:34:07Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,306 views** and **1,903 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:35:25Z** · [YouTube post](https://www.youtube.com/watch?v=uhnfIfI1LKw) showed **253,340 views**.
+
 [Research rules](../METHODOLOGY.md) · [Post observations](../data/observations.csv) · [Radar](../README.md)

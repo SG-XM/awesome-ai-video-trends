@@ -50,4 +50,10 @@ The captions link these posts to the theme. The template supplies the choreograp
 - **2027-01-01T10:34:13Z** · [@_ka_t_te__ on TikTok](https://www.tiktok.com/@_ka_t_te__/video/7714696049079700757) showed **99,300 views** and **1,399 likes**.
 - **2027-01-01T10:34:14Z** · [@eicarlosofc on TikTok](https://www.tiktok.com/@eicarlosofc/video/7718613692648082709) showed **86,500 views** and **1,115 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:45Z** · [@zaraza_sueta on TikTok](https://www.tiktok.com/@zaraza_sueta/video/7715500619989142791) showed **494,100 views** and **16,400 likes**.
+- **2027-01-02T10:34:44Z** · [@_ka_t_te__ on TikTok](https://www.tiktok.com/@_ka_t_te__/video/7714696049079700757) showed **102,600 views** and **1,474 likes**.
+- **2027-01-02T10:34:44Z** · [@eicarlosofc on TikTok](https://www.tiktok.com/@eicarlosofc/video/7718613692648082709) showed **89,400 views** and **1,155 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

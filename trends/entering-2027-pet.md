@@ -26,4 +26,8 @@ Reviewed 2026-12-28. The template text describes the sequence. We checked the co
 
 - **2027-01-01T10:34:17Z** · [@furry_verse on TikTok](https://www.tiktok.com/@furry_verse/video/7718133278447914262) showed **13,000 views** and **226 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:40Z** · [@furry_verse on TikTok](https://www.tiktok.com/@furry_verse/video/7718133278447914262) showed **13,000 views** and **227 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

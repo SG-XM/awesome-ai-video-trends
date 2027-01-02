@@ -17,4 +17,9 @@ Both captions pair the New Year with the 6–7 meme. The first cover shows the d
 - **2027-01-01T10:34:19Z** · [@jaemyung_lee on TikTok](https://www.tiktok.com/@jaemyung_lee/video/7725392055404350728) showed **3,600,000 views** and **709,900 likes**.
 - **2027-01-01T10:34:19Z** · [@bite_your_face on TikTok](https://www.tiktok.com/@bite_your_face/video/7722350578394828045) showed **1,600,000 views** and **525,900 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:39Z** · [@jaemyung_lee on TikTok](https://www.tiktok.com/@jaemyung_lee/video/7725392055404350728) showed **4,800,000 views** and **961,600 likes**.
+- **2027-01-02T10:34:39Z** · [@bite_your_face on TikTok](https://www.tiktok.com/@bite_your_face/video/7722350578394828045) showed **1,600,000 views** and **527,800 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

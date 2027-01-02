@@ -16,4 +16,8 @@ The cover shows the pair waving with 2027. The bag sequence comes from the templ
 
 - **2027-01-01T10:34:17Z** · [@mpwild on TikTok](https://www.tiktok.com/@mpwild/video/7725041628167015719) showed **3,800,000 views** and **274,200 likes**.
 
+## Direct readings on 2 January 2027
+
+- **2027-01-02T10:34:40Z** · [@mpwild on TikTok](https://www.tiktok.com/@mpwild/video/7725041628167015719) showed **4,400,000 views** and **311,500 likes**.
+
 [English index](../README.md#format-index) · [中文索引](../README.zh-CN.md#梗索引) · [Method](../METHODOLOGY.md)

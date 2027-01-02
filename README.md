@@ -1,6 +1,8 @@
 # EveryAITrend Radar · Awesome AI Video Trends
 
-[Browse all 112 format notes](#format-index)
+[Browse all 116 format notes](#format-index)
+
+**2 January 2027 · Watch the alphabet chart.** In [Baca Tantrum](trends/pet-learns-to-read.md), each letter gets a kick. Try making the chart swing a little farther each time. We added four formats and [three first readings and 36 repeat readings](data/observations.csv). Two tracked posts had no verifiable new counts.
 
 **1 January 2027 · Watch the rim of the bag.** In [Kitten New Year Bag](trends/kitten-new-year-bag.md), a second kitten brings the new year. Try showing one ear before the gold digits appear. We added four formats and [four first readings and 32 repeat readings](data/observations.csv). Two tracked posts had no verifiable new counts.
 
@@ -155,7 +157,7 @@ Template pages checked December 16, 2026. We verified page access and listed spe
 
 ## Format index
 
-Browse 112 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
+Browse 116 formats by name. Each note links to its evidence and suggests one change to try. We group casting and setting variants together. [JSON](data/trends.json) · [CSV](data/trends.csv)
 
 | Format | What happens |
 |---|---|
@@ -171,6 +173,7 @@ Browse 112 formats by name. Each note links to its evidence and suggests one cha
 | [Aura Flex](trends/aura-flex.md) | A rapid portrait montage moves from a ranch fence to a leather sofa and a knowing smile in a blazer. |
 | [Aw Yea Dance](trends/aw-yea-dance.md) | Dancers in matching pajamas swing their arms, turn sideways and lift their elbows on each “aw yea.” The solo version keeps the same cues. |
 | [Babydoll dance](trends/babydoll-dance.md) | The Babydoll two-step pairs a shuffling rhythm with arm circles. The cast can expand from a living-room pair to a trio outdoors. |
+| [Baca Tantrum (Pet Learns to Read)](trends/pet-learns-to-read.md) | A pet in a school backpack faces an alphabet chart and kicks each letter in turn. |
 | [Barking News](trends/barking-news.md) | A dog in a tie barks the headlines at a news desk. The broadcast cuts to the same dog in scuba gear reporting underwater. |
 | [Bicep Heart](trends/bicep-heart.md) | A sleeve goes up and a curved hand completes a heart against a flexed arm. |
 | [Bigfoot wilderness vlog](trends/bigfoot-vlog.md) | Voesis Studios gives a famously elusive creature a public role as a wilderness guide. A later tutorial by Eduardo con IA explains how to make talking Bigfoot and Yeti vlogs with Veo 3. |
@@ -219,6 +222,7 @@ Browse 112 formats by name. Each note links to its evidence and suggests one cha
 | [JD Habibi dance](trends/jd-habibi-dance.md) | A solo dancer smiles on a flower path. In the street duet, two dancers lift their knees together. |
 | [Jingle Bells Singing Cat](trends/jingle-bells-singing-cat.md) | A pet sits beside a Christmas tree and sings Jingle Bell Rock with eyes squeezed shut. |
 | [Jubi Slide (Slickback)](trends/jubi-slide.md) | A dancer travels sideways across a football field in one take. The footwork makes the shoes appear to float over the turf. |
+| [Kanımız Dondu](trends/kanimiz-dondu.md) | Two people hold hands in a gray studio and chant in unison that their blood froze. Both keep a straight face. |
 | [Kangaroo Pouch (Get Scooped Up in the Store)](trends/kangaroo-pouch.md) | A giant kangaroo packs someone headfirst into its pouch in a supermarket. It waits for the feet to disappear before hopping away. |
 | [Keep the Change Pizza Delivery](trends/keep-the-change-pizza-delivery.md) | A nighttime pizza handoff turns into a tipping sketch, with a second hundred-dollar bill as the reveal. |
 | [Kemusan Dance (Subject Three)](trends/kemusan-dance.md) | In Kemusan (科目三), the feet barely travel. The dancer rocks bent knees from side to side, twists at the hips and flicks the wrists as the arms swing out. |
@@ -244,6 +248,7 @@ Browse 112 formats by name. Each note links to its evidence and suggests one cha
 | [Osimhen Sara Dinner (Gabriel Sara Yemek)](trends/osimhen-sara-yemek.md) | A diner scoops up rice by hand, then leans down to eat straight off the plate and grins at the camera. A friend keeps eating. |
 | [Partition (45 Minutes)](trends/partition-45-minutes.md) | A runner in casual clothes ducks into a hotel room and steps back into the hallway in evening wear on the 45-minute cue. |
 | [Patrick Rabbit Dance](trends/patrick-dance.md) | The Patrick Kapustochka routine opens with side steps and sweeping arms, then sends one hand diagonally overhead. |
+| [Pet Lighting Fireworks (Pet Happy New Year)](trends/pet-lighting-fireworks.md) | A pet lights a firework and raises a paw as a New Year greeting fills the sky. |
 | [Pet Revenge Smash Phone](trends/pet-revenge-smash-phone.md) | A cook brushes a paw away from the meat. The pet takes a mallet to the cook’s phone. |
 | [Phonk Car Edit](trends/phonk-car-edit.md) | A fisheye lens rushes toward a car in a garage. Mirrored panels and wheel close-ups cut to “Essa Botada” before a burnout fills the frame with smoke. |
 | [Randy Dance](trends/randy-dance.md) | The Randy Marsh Dance loops a barroom exit. The dancer hops, leaps into a midair split and skips out through the door. |
@@ -251,6 +256,7 @@ Browse 112 formats by name. Each note links to its evidence and suggests one cha
 | [Robot Steals Your Phone](trends/robot-steals-your-phone.md) | A bedtime robot interrupts scrolling with a comic bop, confiscates the phone and puts the sleeper behind a mask. |
 | [Santa Gift](trends/santa-gift.md) | A car becomes a rooftop present. A crane lowers it onto a chimney, with a helicopter option for the delivery. |
 | [Santa Hat Pet](trends/santa-hat-pet.md) | A pet spins in glowing glasses, sheds an oversized Santa hat and leaves with two parrots. |
+| [Self-Driving Car (Who Is Driving This Car?)](trends/self-driving-car.md) | Two passengers riding at night suddenly shout the same question about who is driving. |
 | [Shake It Off dance](trends/shake-it-off-dance.md) | Three subway dancers share a row for claps, kicks and shoulder shakes. |
 | [Sidewalk Drop-In](trends/sidewalk-drop-in.md) | Boots land on a sidewalk. The camera tilts up as the walker approaches, brushes back their hair and peers over sunglasses. |
 | [Singing Birthday Cat](trends/singing-birthday-cat.md) | A pet stands upright and sings Happy Birthday while holding a cake with lit candles. |
